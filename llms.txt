@@ -1,44 +1,39 @@
 # Mission Canvas
 
-> Software built around how your business works, running on your own computers. We audit the workflow, build the application and hand it over. No per-seat fees.
-
-Mission Canvas builds private AI software for small and mid-sized businesses. Each engagement starts with a workflow audit, then the application is built from a working starting point for the industry (a "canvas") and runs on the business's own computers. One job, one fixed price, quoted after the audit. 25% at signing, 75% on delivery and acceptance. Never per seat, no subscription. Get started: https://missioncanvas.ai/audit/
+> Private AI for your business. Mission Canvas learns how a small or medium business works, builds AI tools around it from building blocks, and hands them over to run on the business's own computers. One job, one fixed price, never per seat. To talk to us: https://missioncanvas.ai/book/
 
 ## Main pages
 
-- [Mission Canvas: private AI software for small businesses](https://missioncanvas.ai/): Software built around how your business works, running on your own computers. We audit the workflow, build the application and hand it over. No per-seat fees.
-- [Get Started](https://missioncanvas.ai/audit/): Bring the job that keeps coming back. Pick a time and a video link comes with the booking.
-- [Private AI software by industry](https://missioncanvas.ai/canvases/): Private AI software for construction, schools, logistics, front desks, events and venues, clinics and back offices. Find a canvas that gets you close; we make it fit.
-- [Private AI software for small businesses: questions answered](https://missioncanvas.ai/faq): Answers to what owners ask about private AI software before an audit: what it is, what it costs, who owns it, and where the data goes.
-- [I built an AI automation for my business and it keeps breaking. Who can help me finish it?](https://missioncanvas.ai/finish-a-stuck-ai-automation): Bring one example of where the work stops and what the person doing the job expected to happen next. Mission Canvas can review the job, scope a build around it and hand the finished tool over to your team.
-- [What can you offer clients who ask for private AI?](https://missioncanvas.ai/for-it-providers/clients-asking-about-ai): Mission Canvas helps IT providers run one recurring job on the client’s machines. Agree which files it uses and who checks the result.
-- [How it works](https://missioncanvas.ai/how-it-works): What happens to your files, step by step, and what working with Mission Canvas looks like, from the audit to handover in four to six weeks.
-- [Palette: a free local AI app for your documents](https://missioncanvas.ai/palette): A free local AI app for Mac, Windows and Linux. Give it one folder. It reads only what you allow, on your computer, and links every line to its source.
-- [Pricing: one job, one fixed price](https://missioncanvas.ai/pricing): One job, one fixed price, quoted after the audit. 25% at signing, 75% on delivery and acceptance. Never per seat, no subscription.
-- [Can AI check client files without uploads?](https://missioncanvas.ai/private-ai-for-confidential-files): Mission Canvas builds tools that read the files you choose on your own computers. Test a check with sample files first.
-- [Private, on-premise AI: your files stay on your computers](https://missioncanvas.ai/security): Your files are read on your own computers. Agree what is read, what may leave and how the team checks the result.
+- [Mission Canvas: Private AI for Your Business](https://missioncanvas.ai/): Private AI built around how your business works, running on your own computers. Healthcare, construction, offices and local businesses. Book a call.
+- [How it works](https://missioncanvas.ai/how-it-works): Discover, Imagine, Build, Grow: how Mission Canvas turns the way your business works into private AI tools on your own computers, and what you do at each step.
+- [Pricing: one job, one fixed price](https://missioncanvas.ai/pricing): One fixed price per job, set by what we build. 25% at signing, 75% on delivery and acceptance. Never per seat, never by the hour.
+- [Book a call](https://missioncanvas.ai/audit/): Book a free call with Mission Canvas: a conversation about your business and the work that eats your week. No technical knowledge needed.
+- [Your data stays yours: private, on-premise AI](https://missioncanvas.ai/security): Your files stay on your computers. What is read locally, what may leave, and what your team can check.
+- [Questions about private AI for your business](https://missioncanvas.ai/faq): What owners ask before a call: what Mission Canvas is, who it's for, what it costs, who owns it, and where your data goes.
+- [About](https://missioncanvas.ai/about): Mission Canvas builds private AI for small and medium businesses, from San Francisco. The team, what we believe, and why.
+- [Partners: offer private AI to the businesses you serve](https://missioncanvas.ai/partners): For bookkeepers, IT providers, agencies and installers: offer private AI to the businesses you already serve. 3% for an introduction, 30% to sell and install, up to 50% to build with us.
+- [What is Mission Canvas? Private AI for your business](https://missioncanvas.ai/what-is-mission-canvas): Mission Canvas builds private AI for small and medium businesses: tools built around how your business works, from building blocks, running on your own computers, and handed over for you to own.
+- [Why Mission Canvas: private AI you own](https://missioncanvas.ai/why-mission-canvas): Your business already knows what it needs to know. Mission Canvas puts it in order on your own computers and builds the software that works with it.
 
 ## Industries
 
-- [Construction job costing and fleet software](https://missioncanvas.ai/canvases/construction): Mission Canvas scopes construction job costing and fleet software around your crew’s existing work. Start with a change order, job-cost export or fleet record.
-- [Private AI for schools: student lenses and parent summaries](https://missioncanvas.ai/canvases/education): Private AI for schools: teachers say what they noticed and each student’s lens updates with what works, accommodations and CEFR milestones, on your own machines.
-- [Ticketing and access control software for venues](https://missioncanvas.ai/canvases/events-venues): Ticketing and access control software for events and venues: online sales, the gate, the box office and your visitor list in one system.
-- [Private patient check-in and scheduling software](https://missioncanvas.ai/canvases/healthcare): Patient check-in, scheduling and queues for clinics, with patient data kept on your own computers. In progress: get started to shape it.
-- [Order tracking software for small logistics companies](https://missioncanvas.ai/canvases/logistics): Order tracking software for small logistics companies: orders, stages and customer updates in one place, checked overnight on your own computers.
-- [Invoice processing automation for small businesses](https://missioncanvas.ai/canvases/office): Invoice processing automation for small businesses: invoices read, checked and filed, and the repetitive back-office work done on your own computers.
-- [AI receptionist for small businesses: phone, WhatsApp, email](https://missioncanvas.ai/canvases/voice-front-desk): An AI receptionist for small businesses: it answers the phone, WhatsApp and email, books and reschedules on your calendar, and hands over to a person.
+- [Private AI by industry](https://missioncanvas.ai/canvases/): Private AI for healthcare, construction and real estate, offices, local businesses, front desks, logistics, education and events. Built around how your business works, on your own computers.
+- [Private AI for healthcare: clinics, practices and hospital emergency rooms](https://missioncanvas.ai/canvases/healthcare): Private AI for clinics, practices and hospitals: patient flow, scheduling, intake, front desk and emergency-room triage support, built around your rules and run on your own computers.
+- [Private AI for construction and real estate: job costs, change orders, invoices](https://missioncanvas.ai/canvases/construction): Change orders, invoices, delivery tickets and fleet records tied to the job, checked on your own computers.
+- [Private AI for offices: invoice processing, client files, recurring work](https://missioncanvas.ai/canvases/office): Invoices read, checked and filed; questions answered from the record; recurring office work done the same way every time, on your own computers.
+- [Private AI for shops and local businesses](https://missioncanvas.ai/canvases/local-business): Calls answered, orders tracked and supplier paperwork filed, with private AI built around your shop and run on your own computers.
+- [AI receptionist for small businesses: phone, WhatsApp, email](https://missioncanvas.ai/canvases/voice-front-desk): An AI receptionist that answers the phone, WhatsApp and email, books on your real calendar, and hands over to a person.
+- [Order tracking software for small logistics companies](https://missioncanvas.ai/canvases/logistics): Know which order is late before the customer calls: orders, stages and customer updates checked overnight on your own computers.
+- [Private AI for schools: student profiles and parent summaries](https://missioncanvas.ai/canvases/education): A living picture of every student, on the school's own machines: observations, progress notes, parent summaries and exercises.
+- [Ticketing and access control software for venues](https://missioncanvas.ai/canvases/events-venues): One system from the ticket sale to the gate: ticketing, check-in, the box office and your visitor list.
 
 ## Optional
 
-- [About](https://missioncanvas.ai/about): The people behind Mission Canvas, and why we build software around how your business works, on your own computers.
-- [Download the apps](https://missioncanvas.ai/apps/): Download the desktop apps for your team, for Mac, Windows and Linux.
-- [Book a call · Mission Canvas](https://missioncanvas.ai/book): 
-- [Book a call with Andrejs Salmins · Mission Canvas](https://missioncanvas.ai/book-andrejs): 
-- [Book a call with Jason Covington · Mission Canvas](https://missioncanvas.ai/book-jason): 
-- [Book a call with Mical Neill · Mission Canvas](https://missioncanvas.ai/book-mical): 
-- [Developer docs](https://missioncanvas.ai/docs): Where to find install instructions for the command line and the desktop apps.
-- [Join as a partner](https://missioncanvas.ai/partners): Offer the small businesses you already serve private software built around one job and running on their own computers. We build it and stand behind it for 18 months. You earn a share of every project.
-- [Press and media](https://missioncanvas.ai/press): Press releases, coverage, company facts and logos for Mission Canvas, plus who to contact for interviews.
-- [Privacy and data handling](https://missioncanvas.ai/privacy): What this website collects, why, where it is kept and who can see it, and how Mission Canvas handles your business files.
-- [What is Mission Canvas](https://missioncanvas.ai/what-is-mission-canvas): Software built around how your business already works, running on your own computers, and handed over to you.
-- [Why Mission Canvas](https://missioncanvas.ai/why-mission-canvas): Software built around how your business works, running on your own computers, one fixed price per job, never per seat.
+- [Palette: a free local AI app for your documents](https://missioncanvas.ai/palette): Palette is a free desktop app for Mac, Windows and Linux. Give it one folder: it reads only what you allow, on your computer, and every line leads back to its source.
+- [Download the apps](https://missioncanvas.ai/apps/): Desktop apps for Mac, Windows and Linux that run on your own computer: Palette, the education workspace, and the command line.
+- [Can AI check client files without uploads?](https://missioncanvas.ai/private-ai-for-confidential-files): Private AI that checks client files on your own computers: follow a number back to the ledger, trace a figure to its source, work within a no-upload policy.
+- [What can you offer clients who ask for private AI?](https://missioncanvas.ai/for-it-providers/clients-asking-about-ai): For IT providers and MSPs: turn a client's AI request into one scoped job, built on their own machines, with a partner share for you.
+- [I built an AI automation for my business and it keeps breaking. Who can help?](https://missioncanvas.ai/finish-a-stuck-ai-automation): Got an AI automation that keeps breaking? We help small businesses finish it as a tool built around the job, handed over to run on your own computers.
+- [Press and media](https://missioncanvas.ai/press): Facts, the logo, and who to talk to about Mission Canvas.
+- [Privacy and data handling](https://missioncanvas.ai/privacy): How this website and our booking page handle your details, and how we scope data handling for the software we build.
+- [Developer docs](https://missioncanvas.ai/docs): The Mission Canvas command line: install, and the first three commands.

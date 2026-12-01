@@ -1,1432 +1,1319 @@
-# Mission Canvas
-
-> Software built around how your business works, running on your own computers. We audit the workflow, build the application and hand it over. No per-seat fees.
-
-Mission Canvas builds private AI software for small and mid-sized businesses. Each engagement starts with a workflow audit, then the application is built from a working starting point for the industry (a "canvas") and runs on the business's own computers. One job, one fixed price, quoted after the audit. 25% at signing, 75% on delivery and acceptance. Never per seat, no subscription. Get started: https://missioncanvas.ai/audit/
-
----
-
-Source: https://missioncanvas.ai/
-
-# Software built around your business, on your own computers.
-Start with the one job that eats your week. We build the software around it.
-Get Started
-Who this is for
-
-## Small and mid-sized businesses.
-Owners and operations leads who are tired of typing the same thing into three systems. Pick your industry.
-‹
-- CV-05 In progress Construction & Real Estate Job site, office and fleet in one system.
-- CV-06 In progress Healthcare Patient flow and queues, with sensitive data kept where it belongs.
-- CV-07 In progress Office & Administration Invoices, queries and recurring paperwork, read, checked and filed.
-- CV-08 Everything else If the work runs on documents, records and rules, we can build for it. ›
-Each industry page lists what it handles today. New features are agreed in the audit and built for you, so the
-list is a floor, not a ceiling.
-See the work on screen Logistics Today, at a glance Edited demo · sample orders Front desk Calls and handovers Edited demo · Italian interface Education Capture an observation App screenshot · version 0.2.106 Construction Build an estimate from assemblies Partner-developed · staging demo Events From sale to the gate Workflow schematic · illustrative Palette Start with your own work App screenshot · starting screen
-Logistics · Today, at a glance Morning summary, order counts and bottlenecks in one view. Based on the supplied dashboard image; branding edited for this demonstration. Explore Logistics →
-Front desk · Calls and handovers Agent status, pending rule changes and transfers to a person. Identifying details edited; displayed figures illustrate the interface, not verified customer results. Explore Front desk →
-Education · Capture an observation Dictate or type an observation. The teacher reviews the suggested fields before saving. Explore Education →
-Construction · Build an estimate from assemblies Reusable assemblies put materials and unit costs in one place. Edited staging screen from the construction walkthrough; branding and account details removed. Availability is scoped separately. Explore Construction →
-Events · From sale to the gate
-- 01 Configure
-- Tenant
-- Event or venue
-- Checkout
-- Offers
-- Forms
-- Ticket types
-- 02 Sell
-- Storefront · Back office · POS
-- Server-side quote
-- Order · pending
-- Payment
-- Order · processed
-- 03 Fulfil
-- Tickets + QR
-- Email + PDF
-- Contacts · attendees
-- Notifications
-- Statistics
-- 04 Access
-- Checkpoint scan
-- Rule validation
-- Approved / denied + reason
-- Live occupancy
-- 05 Report
-- Gross · tax · fee · net
-- Reconciliation
-- CSV export
-- Audit log Interface schematic · illustrative data Follow a ticket through configuration, payment, fulfilment, admission and reporting. This is a workflow schematic, not a product screenshot. Explore Events →
-Palette · Start with your own work Start a brief or reply, or choose a folder before working with documents. This screenshot shows the starting screen from an earlier build. Explore Palette →
-For your business
-
-## Software built around how you already work.
-We audit how the work moves, build from a working start for your industry, and hand it over to run on your computers. Get Started
-Free for you
-
-## Palette⁠&trade;, a free local AI app for your documents.
-Give it one folder. It reads only what you allow, on your computer, and links every line to its source. Get Palette free
-Sound familiar?
-Software shouldn't need a workaround for the workaround.
-Every company has them.
-The spreadsheet that fixes the CRM.
-The manual check that keeps the process from going wrong.
-The person everyone asks because the system doesn't tell them what to do.
-It's easy to call this "just how we work." It isn't. It's what happens when the software stops matching the business.
-You know where the hours go. We build the software around how you actually work, so your team stops making up for it.
-How it works
-
-## From the way you work to software you can run, in four to six weeks.
-01 Audit 02 Redesign 03 Assemble 04 Operate
-
-### Audit
-We sit with your team and map how work really moves: the tools, the files, the handoffs. We measure where time goes, starting with the one job that costs you the most. What you get
-Process map · Where the hours go How long it all takes
-Four to six weeks from the audit to handover, depending on what the audit finds.
-
-### Redesign
-We cut the steps that only exist to move information from one system to another. What you get
-The new way of working, on paper How long it all takes
-Four to six weeks from the audit to handover, depending on what the audit finds.
-
-### Assemble
-We start from the working application for your industry, change it to fit, and build the parts only you need. What you get
-Your application, set up How long it all takes
-Four to six weeks from the audit to handover, depending on what the audit finds.
-
-### Operate
-The software takes over repeat work: data entry, reports, filing. We measure it and adjust it with your team. What you get
-Running in your business How long it all takes
-Four to six weeks from the audit to handover, depending on what the audit finds.
-Get Started
-For bookkeepers, IT firms and installers
-
-## Start with one customer workflow.
-You already know the customer’s work. We help turn one recurring task into software they can use and check on their own systems. Start with a scoped engagement; agree the output and the check before expanding.
-Discuss a customer workflow → How partnering works → See our work samples →
-
-## Questions.
-What is Mission Canvas?
-Software built around how your business already works, running on your own computers. We audit how the work moves, build the application from a working starting point for your industry, and hand it over to you. Who is it for?
-Small and mid-sized businesses whose work runs on documents, records and rules: education, logistics, front desk and voice, events and venues today; construction, healthcare and office work in progress. What do you build beyond a chat interface?
-Mission Canvas builds an application around an agreed workflow, with the inputs, review steps and output your team needs. We scope the local processing and any outside connections before delivery. What happens in the audit?
-We sit with your team and map how the work really moves: the tools, the files, the handoffs. We measure where the time goes. You get a process map and a list of where the hours go. How long does it take?
-Four to six weeks from the audit to handover, depending on what the audit finds.
-Show all 14 questions
-Start with an audit
-
-## Stop working around your software. Build it around your business. Get Started
-Your company already knows how to work. Your software should too.
-
----
-
-Source: https://missioncanvas.ai/about
-
-About Mission Canvas
-
-# AI should back up your expertise, not replace it.
-We help businesses see, own and improve the work that matters most, with AI they can answer for.
-
-## The team.
-
-### Jason Covington
-Fractional CFO, CPO and COO practice.
-
-### Mical Neill
-Twelve years in voice and knowledge systems.
-
-### Daniele Mulas
-IT, and making things useful to real people.
-
-### Pierfrancesco Borghero
-Running development teams.
-
-## What we believe.
-
-### Own your workflows. Don’t rent your intelligence.
-What your company knows sits in email, calendars, documents, drives and people’s heads. We connect it on hardware you control.
-
-### You decide what runs where.
-Requests run on your machines. You decide what leaves, which AI models are used, and why.
-
-### Work should be visible.
-Spreadsheets changed finance. Computer-aided design changed engineering. We want you to see how work flows, and improve it.
-
-## What we’re working toward.
-These are outcomes we’re working to prove, not results we claim today.
-
-### Give people their time back
-Cut repetitive work, so attention goes to people, ideas and decisions.
-
-### Make AI understandable
-Systems you can see into, explain and check. No black boxes.
-
-### Connect what you know
-Turn scattered information into something your team can search and share.
-
-### Keep what people know
-Capture how work is done before it leaves with someone who retires.
-
-### AI for everyone
-Let anyone design a workflow, not only developers and data scientists.
-
-### Work better together
-Let teams build, share and improve their workflows together.
-
-### Earn trust
-Privacy, security and human oversight first. Technology should earn trust, not demand it.
-
-## Wherever paperwork piles up.
-Healthcare is where this matters most. Patient information needs clearly defined access and processing boundaries. With Mission
-Canvas, sensitive work stays on a local model, and every answer records the path it took.
-
-## Your company already knows how to work. Your software should too.
-The audit comes first. Building the tool is a separate job, quoted before you commit. Get Started
-
----
-
-Source: https://missioncanvas.ai/apps/
-
-Download
-
-# Download the apps.
-Desktop apps for Mac, Windows and Linux. They run on your own computer.
-
-## Palette
-Free. Try it on your own files.
-Windows supports creating, shaping, downloading and printing documents. Attachments, local mail/calendar inclusion and saving to a folder are not yet available there. Current release limits.
-Mac Windows Linux
-
-## Education
-Education workspace
-Mac Windows Linux
-
-## After it downloads.
-- Mac Open the.dmg and drag the app into Applications. Palette is signed and notarized.
-If macOS still says the app can't be verified, right-click it and choose Open.
-- Windows Run the -Setup.exe installer. Palette's installer is code-signed. See each app's release notes for its publisher and download checks.
-- Linux Palette is a.deb: open it with your software installer, or run
-sudo apt install ~/Downloads/MissionCanvas.deb. The other apps are.AppImage files,
-which download without permission to run, so double-clicking does nothing. In a terminal, chmod +x
-the file, then run it. On Ubuntu 22.04 or newer, first sudo apt install libfuse2. On Ubuntu 24.04 an
-AppImage may quit at once with a "SUID sandbox" error; start it with --no-sandbox.
-For developers
-
-## Install the command line.
-A terminal build for asking questions against a repository or a folder. It ships on its own release train and is
-not the same build as the apps above. Developer docs
-macOS / Linux curl -fsSL https://missioncanvas.ai/install-cli.sh | sh
-Windows irm https://missioncanvas.ai/install-cli.ps1 | iex
-
----
-
-Source: https://missioncanvas.ai/audit/
-
-Get Started
-
-# Bring the job that keeps coming back.
-Tell us how the work moves between people, documents and systems. If you support other businesses, start with one customer workflow. Pick a time and a video link comes with the booking.
-Get Started
-Keep customer names, confidential documents, credentials and personal records out of the booking page. How we handle your data.
-
----
-
-Source: https://missioncanvas.ai/book
-
-
-
----
-
-Source: https://missioncanvas.ai/book-andrejs
-
-
-
----
-
-Source: https://missioncanvas.ai/book-jason
-
-
-
----
-
-Source: https://missioncanvas.ai/book-mical
-
-
-
----
-
-Source: https://missioncanvas.ai/canvases/
-
-Canvases
-
-# Pick your industry.
-Each one starts from a working application for that industry: its documents, its words and its rules, already
-built. We change it to fit you.
-- CV-05 In progress
-
-## Construction & Real Estate
-Run the job, not the paperwork. Job sites · Delivery tickets · Fleet and fuel
-- CV-01
-
-## Education
-A living picture of every student, on your own machines. Student lenses · Observations · Parent summaries
-- CV-02
-
-## Logistics
-Know which order is late before the customer calls. Order tracking · Overnight risk check · Questions from the record
-- CV-03
-
-## Voice & Front Desk
-Every call answered. Every booking on the calendar. AI phone agents · WhatsApp · Booking
-- CV-04
-
-## Events & Venues
-One system from the ticket sale to the gate. Ticketing · Access control · POS · Visitor CRM
-- CV-06 In progress
-
-## Healthcare
-Patient flow without the paperwork. Patient flow · Scheduling · Clinical operations
-- CV-07 In progress
-
-## Office & Administration
-Invoices read, checked and filed. Invoices · Queries · Recurring work
-- CV-08
-
-## Your field
-If the work runs on documents, records and rules, we can build for it. Scoped in the audit · Built for you
-
-## Do what you do best. We'll handle the software.
-The audit comes first. Building the tool is a separate job, quoted before you commit. Get Started
-
----
-
-Source: https://missioncanvas.ai/canvases/construction
-
-Construction and Real Estate
-
-# Did that change order make it into your job costs?
-Keep approved changes, invoices and site records tied to the job. We build the checks around the computers your crew already uses.
-See how it works Book a 15-minute workflow call
-Illustrative workflow
-
-## The change is approved. Can the office find it?
-
-### Today
-A foreman has the approved change in an email. The office has a job-cost export. Someone has to match them before the next cost review.
-
-### What you could build
-A check flags an approved change with no match in the export. The office compares the job number and cost code against the original before updating the record.
-
-## Where does your paperwork get stuck?
-Choose the sticking point to see what to bring to a first review.
-An approved change is missing from job costs
-Bring a sample approved change and a job-cost export. Mark the job and cost code your reviewer would use to match them. Invoices are hard to match to site records
-Start with one sample invoice and its delivery ticket. Identify where the office loses the reference back to the job. Fleet maintenance slips between schedules
-Pick one vehicle and a sample service log. Agree who confirms the next service date and where that date should appear. Job files need to stay on your computers
-Use a sample export on a machine you already own. Review where each step runs and which steps, if any, need an outside service.
-Partner-developed · staging demonstration
-
-## Start an estimate with reusable assemblies.
-A screen from the construction walkthrough: components, units and costs in one table. This edited staging example shows the workflow; availability and delivery are agreed separately. Branding and account details removed for demonstration. Staging data is illustrative.
-
-## One scoped job, from audit to handover.
-What working with us looks like, so you know how much disruption to expect.
-
-### Audit
-We walk through how a job moves from the site to the office: notes, delivery tickets, fuel, costs.
-
-### Redesign
-We cut the steps where someone retypes the same thing into another system.
-
-### Assemble
-We agree the application, cost codes and forms needed for the scoped job.
-
-### Operate
-Your crew uses it on live jobs. We adjust it with you as it runs.
-
-## Your job files stay on your computer.
-- Files are read and organized on a computer you already own. No data migration. No new cloud account.
-- If you use an outside AI model, only what that task needs is sent, and it's logged.
-- You can run local models instead, and send nothing out. How we handle your data
-
-## Bring one job you want to fix.
-We’ll talk through what gets lost between the site and the office, and what a first workflow could cover. Book a 15-minute workflow call
-
----
-
-Source: https://missioncanvas.ai/canvases/education
-
-Canvases CV-01 Education
-
-# Private AI for schools A living picture of every student, on your own machines.
-Say or type what you noticed in under a minute. The right student’s lens updates: strategies that work, accommodations, CEFR milestones. Student data never leaves the school.
-Get Started
-
-## What it handles today.
-These parts work now. Anything else your business needs is agreed in the audit and built for you. This list is the floor, not the ceiling.
-- 01
-
-### Student and classroom lenses
-A learning profile for each student and each class that keeps growing across grades and teachers.
-- 02
-
-### Progress notes and IEPs
-Bring in a note that covers several students. Each student gets only their own part, with a confidence badge.
-- 03
-
-### Summaries for parents
-Drafted only from confirmed lens entries. Nothing goes home until every sentence traces back to one.
-- 04
-
-### Exercises from your coursework
-Activities adapted from the school’s own coursework and textbooks, in three tiers.
-
-## See it on a real day.
-A recording of the shipped build, unedited.
-Education · recording ↑ Recorded 21 September 2026 on version 0.2.106, unedited: roster import, a report card into the lenses, an observation, a summary and a three-tier activity. The class is a sample.
-Built around your workflow · Scope and delivery agreed before work begins
-Everything it already does: 8 modules, 42 features
-- M-01 Students A lens per student, built from what the school already writes down.
-- M-02 Observe A short note, attached to the right child, in under a minute.
-- M-03 Assess Language work reviewed, not graded by a machine.
-- M-04 Prepare and Plan Lessons from the coursework the teacher already has.
-- M-05 Summaries What goes home is checked before it goes.
-- M-06 Ask Questions answered on the machine, and it says so.
-- M-07 Governance and privacy The verdict is computed from the log, not asserted.
-- M-08 Coordinator views The school, seen across classrooms.
-
-## Your files stay on your computer.
-- Files are read and organised on a computer you already own. No data migration. No new cloud account.
-- If you use an outside AI model, only what that task needs is sent, and it is logged.
-- You can run local models instead, and send nothing out. How we handle your data Other industries
-- CV-05 Construction & Real Estate
-- CV-02 Logistics
-- CV-03 Voice & Front Desk
-- CV-04 Events & Venues
-- CV-06 Healthcare
-- CV-07 Office & Administration
-
-## Show us the job that eats your week.
-The audit comes first. Building the tool is a separate job, quoted before you commit. Get Started
-
----
-
-Source: https://missioncanvas.ai/canvases/events-venues
-
-Canvases CV-04 Events & Venues
-
-# Ticketing and access control software for venues One system from the ticket sale to the gate.
-Ticketing, check-in, the box office and your visitor list, for events and permanent venues.
-Get Started
-
-## What it handles today.
-These parts work now. Anything else your business needs is agreed in the audit and built for you. This list is the floor, not the ceiling.
-- 01
-
-### Tickets
-Issued once, by type, and checked at every gate.
-- 02
-
-### The gate
-A clear yes or no at every scan, with the reason.
-- 03
-
-### The box office
-Online and walk-up sales in one catalogue, and a cash drawer that adds up.
-
-## See it on a real day.
-Interface schematics with illustrative data. Product screenshots will replace them.
-Events & Venues · End-to-end pipeline
-- 01 Configure
-- Tenant
-- Event or venue
-- Checkout
-- Offers
-- Forms
-- Ticket types
-- 02 Sell
-- Storefront · Back office · POS
-- Server-side quote
-- Order · pending
-- Payment
-- Order · processed
-- 03 Fulfil
-- Tickets + QR
-- Email + PDF
-- Contacts · attendees
-- Notifications
-- Statistics
-- 04 Access
-- Checkpoint scan
-- Rule validation
-- Approved / denied + reason
-- Live occupancy
-- 05 Report
-- Gross · tax · fee · net
-- Reconciliation
-- CSV export
-- Audit log Interface schematic · illustrative data ↑ Configuration, sale, fulfilment, access and reporting share one data model. Every state change is an event.
-Built around your workflow · Scope and delivery agreed before work begins
-Everything it already does: 15 modules, 80 features
-- M-01 Platform and governance Multi-tenant foundations, licensing and access control.
-- M-02 Events The event as a first-class object, from draft to archive.
-- M-03 Venues and locations Sell on a place, not only on a date.
-- M-04 Catalogue Products, add-ons, stock and tax.
-- M-05 Checkout A configurable point of sale, online or in store.
-- M-06 Form engine Structured data collection, versioned and reusable.
-- M-07 Orders Three channels, one authoritative quote.
-- M-08 Payments Stripe as the source of truth, fees included.
-- M-09 Ticketing Typed tickets, issued once.
-- M-10 Check-in A complete decision at every gate.
-- M-11 POS The box office, with a cash drawer that adds up.
-- M-12 Contacts and CRM A CRM fed by the sale itself.
-- M-13 Profiling Know your visitors without writing code.
-- M-14 Notifications and automations An event bus you can build on.
-- M-15 Tenant administration Everything an operator needs to run their own house.
-
-## What runs on your computer and what uses an outside service is agreed in the audit.
-- Files are read and organised on a computer you already own. No data migration. No new cloud account.
-- If you use an outside AI model, only what that task needs is sent, and it is logged.
-- You can run local models instead, and send nothing out. How we handle your data Other industries
-- CV-05 Construction & Real Estate
-- CV-01 Education
-- CV-02 Logistics
-- CV-03 Voice & Front Desk
-- CV-06 Healthcare
-- CV-07 Office & Administration
-
-## Show us the job that eats your week.
-The audit comes first. Building the tool is a separate job, quoted before you commit. Get Started
-
----
-
-Source: https://missioncanvas.ai/canvases/healthcare
-
-Canvases CV-06 Healthcare In progress
-
-# Patient check-in and scheduling software Patient flow without the paperwork.
-Check-in, scheduling and queues, with patient data kept on your own computers.
-Get Started
-
-## What it is being built around.
-This canvas is in progress, so these are what it is being built around, not finished features. There are no screenshots yet.
-- 01
-
-### Patient flow
-Who is here, who is next, and where each patient is.
-- 02
-
-### Scheduling
-Appointments, changes and cancellations in one book.
-- 03
-
-### Clinical operations
-The admin around care, with sensitive data kept where it belongs.
-In progress · Scope and delivery agreed before work begins
-
-## Your files stay on your computer.
-- Files are read and organised on a computer you already own. No data migration. No new cloud account.
-- If you use an outside AI model, only what that task needs is sent, and it is logged.
-- You can run local models instead, and send nothing out. How we handle your data Other industries
-- CV-05 Construction & Real Estate
-- CV-01 Education
-- CV-02 Logistics
-- CV-03 Voice & Front Desk
-- CV-04 Events & Venues
-- CV-07 Office & Administration
-
-## Show us the job that eats your week.
-The audit comes first. Building the tool is a separate job, quoted before you commit. Get Started
-
----
-
-Source: https://missioncanvas.ai/canvases/logistics
-
-Canvases CV-02 Logistics
-
-# Order tracking software for small logistics companies Know which order is late before the customer calls.
-Orders, stages and customer updates in one place, checked overnight on your own computers.
-Get Started
-
-## What it handles today.
-These parts work now. Anything else your business needs is agreed in the audit and built for you. This list is the floor, not the ceiling.
-- 01
-
-### The order file
-One record per order, from quote to closed, across 14 stages. Your spreadsheet is the import.
-- 02
-
-### The morning list
-Worked out overnight: what stalled, what is at risk, and where the bottleneck is.
-- 03
-
-### Customer updates
-Drafted from the record. A person approves each one before it goes.
-
-## See it on a real day.
-Demonstration based on the supplied logistics dashboard, with branding edited. Sample orders.
-Logistics · Today, at a glance ↑ The morning summary, order counts and bottlenecks in one view.
-Built around your workflow · Scope and delivery agreed before work begins
-Everything it already does: 8 modules, 35 features
-- M-01 Today The control tower, computed overnight.
-- M-02 Orders One record per order, from quote to closed.
-- M-03 Customers Local-only, by rule.
-- M-04 Dashboard A weekly scorecard the operator can reshape.
-- M-05 Imports Preview writes nothing.
-- M-06 Ask Classified before answered.
-- M-07 Governance and settings Who answered, and from where.
-- M-08 Deliverables Drafted from the record, approved by a person.
-
-## Your files stay on your computer.
-- Files are read and organised on a computer you already own. No data migration. No new cloud account.
-- If you use an outside AI model, only what that task needs is sent, and it is logged.
-- You can run local models instead, and send nothing out. How we handle your data Other industries
-- CV-05 Construction & Real Estate
-- CV-01 Education
-- CV-03 Voice & Front Desk
-- CV-04 Events & Venues
-- CV-06 Healthcare
-- CV-07 Office & Administration
-
-## Show us the job that eats your week.
-The audit comes first. Building the tool is a separate job, quoted before you commit. Get Started
-
----
-
-Source: https://missioncanvas.ai/canvases/office
-
-Canvases CV-07 Office & Administration In progress
-
-# Invoice processing automation for small businesses Invoices read, checked and filed.
-The repetitive back-office work, done on your own computers.
-Get Started
-
-## What it is being built around.
-This canvas is in progress, so these are what it is being built around, not finished features. There are no screenshots yet.
-- 01
-
-### Invoices
-Extracted from what arrives, checked, and filed in the right place.
-- 02
-
-### Queries
-Questions about an invoice or a payment answered from the record.
-- 03
-
-### Recurring work
-The monthly and weekly jobs that follow the same steps every time.
-In progress · Scope and delivery agreed before work begins
-
-## Your files stay on your computer.
-- Files are read and organised on a computer you already own. No data migration. No new cloud account.
-- If you use an outside AI model, only what that task needs is sent, and it is logged.
-- You can run local models instead, and send nothing out. How we handle your data Other industries
-- CV-05 Construction & Real Estate
-- CV-01 Education
-- CV-02 Logistics
-- CV-03 Voice & Front Desk
-- CV-04 Events & Venues
-- CV-06 Healthcare
-
-## Show us the job that eats your week.
-The audit comes first. Building the tool is a separate job, quoted before you commit. Get Started
-
----
-
-Source: https://missioncanvas.ai/canvases/voice-front-desk
-
-Canvases CV-03 Voice & Front Desk
-
-# AI receptionist for small businesses Every call answered. Every booking on the calendar.
-An agent answers the phone, WhatsApp and email, books and reschedules, and hands over to a person.
-Get Started
-
-## What it handles today.
-These parts work now. Anything else your business needs is agreed in the audit and built for you. This list is the floor, not the ceiling.
-- 01
-
-### The appointment book
-Books, reschedules and cancels on your real calendar, and confirms what it did.
-- 02
-
-### Calls a person should take
-A person is always one transfer away, with the conversation so far.
-- 03
-
-### The call record
-Summary, audio and transcript kept for every conversation.
-
-## See it on a real day.
-Edited demonstration of the Italian interface. Identifying details removed; figures are not verified customer results.
-Voice & Front Desk · Calls and handovers ↑ Agent status, rule changes and transfers to a person, together on the home screen.
-Built around your workflow · Scope and delivery agreed before work begins
-Everything it already does: 9 modules, 38 features
-- M-01 Channels One agent, reachable the way people already reach you.
-- M-02 Agent behaviour Control without prompt engineering.
-- M-03 Human handover A person is always one transfer away.
-- M-04 Booking tools Real actions on a real calendar.
-- M-05 Knowledge What the business is, written once.
-- M-06 Conversations Nothing the agent says is lost.
-- M-07 Caller context The agent knows who is calling before it speaks.
-- M-08 Platform and security Built to be operated for many customers.
-- M-09 Metering and observability Know what runs, what fails and what it costs.
-
-## What runs on your computer and what uses an outside service is agreed in the audit.
-- Files are read and organised on a computer you already own. No data migration. No new cloud account.
-- If you use an outside AI model, only what that task needs is sent, and it is logged.
-- You can run local models instead, and send nothing out. How we handle your data Other industries
-- CV-05 Construction & Real Estate
-- CV-01 Education
-- CV-02 Logistics
-- CV-04 Events & Venues
-- CV-06 Healthcare
-- CV-07 Office & Administration
-
-## Show us the job that eats your week.
-The audit comes first. Building the tool is a separate job, quoted before you commit. Get Started
-
----
-
-Source: https://missioncanvas.ai/docs
-
-Developer docs
-
-# Docs
-The command line is a developer tool under construction, and written documentation for it is not published yet.
-The installer names three commands to start with.
-- mc setup configure models
-- mc run "query" ask something
-- mc health system status
-- Install the command line The two install commands, for macOS, Linux and Windows.
-- Desktop apps Downloads, and what to do after each one downloads.
-- How it works A walkthrough in four steps.
-
----
-
-Source: https://missioncanvas.ai/faq
-
-Questions
-
-# Asked before every audit.
-If yours is not here, ask it in the audit.
-
-## The basics
-What is Mission Canvas?
-Software built around how your business already works, running on your own computers. We audit how the work moves, build the application from a working starting point for your industry, and hand it over to you. Who is it for?
-Small and mid-sized businesses whose work runs on documents, records and rules: education, logistics, front desk and voice, events and venues today; construction, healthcare and office work in progress. What do you build beyond a chat interface?
-Mission Canvas builds an application around an agreed workflow, with the inputs, review steps and output your team needs. We scope the local processing and any outside connections before delivery. What happens in the audit?
-We sit with your team and map how the work really moves: the tools, the files, the handoffs. We measure where the time goes. You get a process map and a list of where the hours go. How long does it take?
-Four to six weeks from the audit to handover, depending on what the audit finds. What is a canvas?
-A working application for one industry: its workflows, its words and its rules, already built. We start from yours and change it to fit, so you do not pay for what already exists. Can my bookkeeper or IT firm bring you in?
-Yes. We work with the advisors a business already trusts, and the first project is done together. How partnering works →
-
-## Cost and ownership
-What does it cost?
-One job, one fixed price, quoted after the audit. 25% at signing, 75% on delivery and acceptance. Never per seat, no subscription. Who owns what you build?
-You do. The application is handed over to run on your hardware. What if we stop working together?
-The application keeps running on your machines.
-
-## Your data and your systems
-Does our data leave our computers?
-Local processing and outside connections are scoped separately. We agree which files the application may read, what an external service would receive and what your team needs to review. See the public Palette page for the limits of the current downloadable app. Do we need new hardware?
-We assess your existing workstation or server against the workflow. Any additional hardware, model or service requirement is agreed in the scope. Can we keep the tools we use today?
-Yes. We build around the tools, files and exports you already use. The audit establishes which connections exist and which would need to be built. What is Palette?
-Our free desktop app for Mac, Windows and Linux. It runs local AI on your own files, one folder at a time, and every claim in what it writes links back to its source.
-
-## Do what you do best. We'll handle the software.
-The audit comes first. Building the tool is a separate job, quoted before you commit. Get Started
-
----
-
-Source: https://missioncanvas.ai/finish-a-stuck-ai-automation
-
-# I built an AI automation for my business and it keeps breaking. Who can help me finish it?
-Bring one example of where the work stops and what the person doing the job expected to happen next. Mission Canvas can review the job, scope a build around it and hand the finished tool over to your team.
-
-## A check you can try
-Bring a made-up input that used to work and one that fails. Walk through both, mark the first different result and show the source a reviewer would use to decide which answer is right.
-This suits a business that wants a tool fitted to a repeatable job and a handover to its own team. A request for immediate repair of a third-party service needs a support agreement with that service.
-
-## What stays on your computer, and what can leave?
-For your broken workflow, start with a folder that contains a sample input from the failing step. Palette lists the files without opening them. You give permission before it reads the files you choose. Follow a line in its generated document to the source sentence. See the folder walkthrough.
-An outside service receives only what the agreed task needs, with permission.
-See what your team can check and how the files are used.
-
-## Set it up yourself or have it built around your job?
-If you like setting up tools yourself, try Palette, the free desktop app for Mac, Windows and Linux. It reads.txt,.md,.csv,.json and.ics files. It skips PDFs and Office files.
-For a fitted tool, Mission Canvas starts with an audit, a review of one job and the files and people it depends on. We design around that job, build the application for your machines and hand it over. You own what we build.
-
-## Questions from small firms
-
-### My small business tried to build an AI assistant and got stuck. What are my options?
-If you enjoy maintaining the setup, isolate one failing step and try it with sample files. For a fitted build, bring the same example to a workflow review.
-
-### How can a freelancer support an AI tool without being on call all the time?
-Write down who owns the tool after handover and who can review a failed result. Agree ongoing support separately when scoping the work.
-
-### Who owns the tool when it is finished?
-The customer owns the application we build and hand over. Use the walkthrough to agree what your team needs to operate it. Book a call about your workflow
-
----
-
-Source: https://missioncanvas.ai/for-it-providers/clients-asking-about-ai
-
-For managed IT and security providers
-
-# What can you offer clients who ask for private AI?
-Turn a client’s AI request into a service you can scope. You lead the conversation. We help build the workflow.
-Mission Canvas helps IT providers run one recurring job on the client’s machines. Agree which files it uses and who checks the result.
-See how it works Book a 15-minute partner call
-Illustrative workflow
-
-## Take one client request to a scope they can review.
-
-### Today
-An accounting client asks for AI at month-end. Their provider still needs to know which check matters, which files it uses and who signs off.
-
-### What you could build
-The provider can propose a first job: compare two sample ledger exports, point to the difference and have the client’s reviewer check the source rows.
-
-## See how an answer links to its source.
-In Palette, select a claim to see the sentence and file it came from. The screenshot uses sample notes. Watch the Palette walkthrough
-
-## Which job would you start with?
-Choose a job to see what you can test with sample files.
-Accounting: compare ledger exports
-Start with two sample CSVs and one discrepancy the client already knows. Agree who checks the result. Legal: find a clause in a sample file
-Use a fictional text file. Ask for the original sentence a reviewer would check and agree what stays on the workstation. Construction: review a change order
-Use a sample change order and job-cost export. Agree which fields to compare and who confirms the result.
-
-## A check you can try
-At a client walkthrough, use a fictional service ticket. Ask the reviewer to point to the file behind one answer and identify who could approve an outside connection.
-This suits a provider whose client can name a recurring job and a person responsible for its output. A request to turn on AI across every department needs a narrower first job.
-
-## What stays on your computer, and what can leave?
-On a client’s workstation, ask the client to choose a sample folder for the demonstration. Palette lists the files without opening them. You give permission before it reads the files you choose. Follow a line in its generated document to the source sentence. See the folder walkthrough.
-An outside service receives only what the agreed task needs, with permission.
-See what your team can check and how the files are used.
-
-## Set it up yourself or have it built around your job?
-If you like setting up tools yourself, try Palette, the free desktop app for Mac, Windows and Linux. It reads.txt,.md,.csv,.json and.ics files. It skips PDFs and Office files.
-For a fitted tool, Mission Canvas starts with an audit, a review of one job and the files and people it depends on. We design around that job, build the application for your machines and hand it over. You own what we build.
-
-## Questions from IT providers
-
-### What should an AI readiness assessment include?
-Map one job from its first file to its last approval. Identify the machine, the person reviewing the result and any connection that would take data outside the client’s control.
-
-### How can a security-focused provider offer AI that keeps client work on their machines?
-Start with supported local files and a local model. Agree the allowed connections with the client before designing the workflow.
-
-### What can we offer a small-business client asking about AI?
-Offer to walk through a single job together. A scoped review gives the client a written account of the work before they decide whether to commission a build.
-Working with us as a partner
-
-## What are your clients asking AI to do?
-Bring one recurring task. We’ll talk through the files it uses, where it can run and who checks the result. Book a 15-minute partner call
-
----
-
-Source: https://missioncanvas.ai/how-it-works
-
-How it works
-
-# From scattered files to one picture of your business.
-We start with one job and the files it already uses. Here is what happens to them, in four steps, all on your own computers.
-Get Started
-
-## The four steps
-01 Read 02 Sort 03 Connect 04 Work
-
-### Start with what you have.
-Files, exports and records, read on your own machines. Nothing to move, nothing to retype. What you get
-A private index of what your company knows
-
-### Work out what each file is about.
-It finds the people, customers, orders, documents, processes and equipment behind the files. What you get
-The things your business is made of
-
-### See how it all fits together.
-It links those things into one picture of how your company works, so the AI gets the connections, not just loose text. What you get
-One connected map of your company
-
-### Put that knowledge to work.
-AI workers, called agents, use the map inside your walls. If an outside model is needed, only what the task needs is sent. What you get
-Context for agents and for your industry’s application
-Working with us
-
-## Four to six weeks, start to handover.
-We start from a canvas: a working application for your industry, with its workflows, words and
-rules already built. Then we change it to fit you.
-
-### Audit
-We sit with your team and map how work really moves: the tools, the files, the handoffs. We measure where time goes, starting with the one job that costs you the most.
-You get Process map · Where the hours go
-
-### Redesign
-We cut the steps that only exist to move information from one system to another.
-You get The new way of working, on paper
-
-### Assemble
-We start from the working application for your industry, change it to fit, and build the parts only you need.
-You get Your application, set up
-
-### Operate
-The software takes over repeat work: data entry, reports, filing. We measure it and adjust it with your team.
-You get Running in your business
-See the workflow
-
-## Three views of everyday work.
-Examples from logistics, front-desk operations and construction. These edited demonstrations show the interfaces; they are not customer testimonials or a promise that every feature is included in a delivery.
-01 See what needs attention The logistics dashboard brings the morning summary and order counts into one view. 02 Keep a person in the loop The front-desk interface shows pending rule changes and transfers to a person. Displayed figures are illustrative. 03 Reuse the work you have done The construction staging example shows reusable assemblies for estimates, with units and costs together.
-See what needs attention
-Keep a person in the loop
-Reuse the work you have done
-Identifying details edited. Construction is a partner-developed staging example. Explore all six examples →
-
-## Your company already has the knowledge. Let's put it to work.
-The audit comes first. Building the tool is a separate job, quoted before you commit. Get Started
-
----
-
-Source: https://missioncanvas.ai/palette
-
-Mission Canvas Palette
-
-# The free local AI app for your documents: Palette
-It asks first. Then it shows its work.
-A free app for your computer. Give it one folder. It lists what is there without opening a file, reads only what
-you allow, and builds a document from the facts you accept. Every line leads back to the sentence it came from.
-Mac Windows Linux
-Palette runs on a computer.
-Send yourself this page
-and open it there.
-Free. No account. Version 0.4.6, released 23 November 2026. Mac is signed and notarised. The Windows installer is code-signed.
-Installation and download checks. Windows in this release: create, shape, download and print documents. File and voice-note attachments, local mail/calendar inclusion and saving to a chosen folder are not yet available on Windows.
-The design we are building toward. The app as it ships today is below, screen by screen.
-See it work · 105 seconds, unedited
-
-## Ask, change, read it back.
-One take on the sample notes: a spoken request finds nineteen facts and the document appears; a spoken change and
-a clicked one each become a new version; then it reads the document aloud in a voice that runs on the machine.
-Recorded 21 September 2026 on a build of 0.3.8 with the two changes that shipped in 0.3.9: the note bar sits at
-the bottom, and spoken requests apply without a confirm card.
-Download the recording, 5 MB
-The rules it keeps · each one can be checked in the app
-Most AI apps tell you what they will do for you. This one is easier to describe by what it will not do without you.
-- 01
-
-### It never goes looking.
-It works on the folders you hand it, one at a time. It does not search the rest of the computer on its own.
-- 02
-
-### It reads nothing until you say so.
-Listing a folder opens no file. Reading starts when you press Grant, and every file it read is listed afterwards.
-- 03
-
-### Nothing in the document is made up.
-Today the document is the facts you accepted, in a fixed layout. If a fact is not in your notes, it is not in the document. Written summaries come next, held to the same rule: every sentence leads back to a source.
-- 04
-
-### Nothing it keeps is hidden.
-On Home, what you asked for is kept and listed on screen in the same turn, and every version of the document is kept. In a matter, your words wait on a card until you keep them.
-- 05
-
-### It does not need a model to work.
-The sample runs with no AI model installed and no key. The app says so on screen.
-- 06
-
-### It keeps a list of what it connects to.
-The app keeps a list of the connections it has made. On a fresh install, after the whole sample, that list reads “none yet”.
-The first five minutes · screens from version 0.3.7, not drawings
-
-## What you will see, in the order you will see it.
-These are the app's own screens, taken from version 0.3.7 running the sample notes. Since then the note bar has
-moved to the bottom, and requests on Home no longer wait on a card. The steps are the same, and they run on your
-own folder.
-- 01 It opens empty, with one button Nothing to set up and no account. “Try it with sample notes” places four invented notes in the app’s own folder, so you can see the whole thing work before it touches anything of yours.
-- 02 It shows you a folder before it reads it Names and counts only. No file is opened to make this list. It says what it would read, what it would skip and why, and waits for you to grant the folder.
-- 03 You say what you want. It asks before keeping anything Type it or hold the mic. It finds the facts in the notes you granted and holds them on a card. On Home in 0.3.9 it keeps them in the same turn and lists what it kept.
-- 04 The document is the facts you accepted Today it is a template, filled in, so there is no sentence in it that nobody wrote. The panel on the right says which model wrote the draft: none.
-- 05 Every line leads back to its sentence Each claim sits beside the words it came from and the file they are in. Nineteen claims, nineteen sources.
-- 06 Click a value to change it Or say the change out loud. It shows the change on a card, you confirm, and the document becomes version 2. Version 1 is kept.
-It opens empty, with one button Nothing to set up and no account. “Try it with sample notes” places four invented notes in the app’s own folder, so you can see the whole thing work before it touches anything of yours. It shows you a folder before it reads it Names and counts only. No file is opened to make this list. It says what it would read, what it would skip and why, and waits for you to grant the folder. You say what you want. It asks before keeping anything Type it or hold the mic. It finds the facts in the notes you granted and holds them on a card. On Home in 0.3.9 it keeps them in the same turn and lists what it kept. The document is the facts you accepted Today it is a template, filled in, so there is no sentence in it that nobody wrote. The panel on the right says which model wrote the draft: none. Every line leads back to its sentence Each claim sits beside the words it came from and the file they are in. Nineteen claims, nineteen sources. Click a value to change it Or say the change out loud. It shows the change on a card, you confirm, and the document becomes version 2. Version 1 is kept.
-What it is for, and what it is not
-
-## Good for
-- A review, brief or summary sheet assembled from scattered notes
-- Finding out where a number in a document came from
-- Seeing what is in a folder before anything is allowed to read it
-- Work where a wrong sentence is expensive
-
-## Not for
-- Searching the web
-- Your inbox or your calendar
-- Booking, buying or doing errands
-- Free writing: emails, essays, posts
-Today It reads plain text:.txt,.md,.csv,.json
-and.ics. PDFs and Office files are listed and skipped, and it tells you so. It is an early build, and it
-is honest about where it stops.
-Install · version 0.4.6 · 23 November 2026
-- Mac
-Open MissionCanvas.dmg and drag the app into Applications. It is signed and notarised. If macOS still says it cannot be verified, right-click the app and choose Open. Download for Mac, 684 MB
-- Windows
-Run MissionCanvas-Setup.exe. The installer is code-signed. Its SHA-256 is below so you can check the download. Download for Windows, 638 MB
-- Linux
-Open MissionCanvas.deb with your software installer, or run sudo apt install ~/Downloads/MissionCanvas.deb. Download for Linux, 699 MB
-The files are still named MissionCanvas. They are Palette. SHA-256: check the file you downloaded
-MissionCanvas.dmg
-5feef6b19a474abec12d7c7e46fb7cabbe5fe137505eec75b24fae7acb16bf4b
-MissionCanvas-Setup.exe
-9fbe97fb8f941ac342b23262aefd73da2d02f7c48d6927c3a5014d218778dbf9
-MissionCanvas.deb
-6a8d8cfb606827f1c8a172d2c5355ee4365edbd117469f440951175e4d7e9d83
-Mac and Linux: shasum -a 256 <file>. Windows: certutil -hashfile <file> SHA256. These
-are the digests GitHub publishes for release desktop-v0.4.6; this page reads them when it is built.
-Price
-
-## Free. No account, no card, no trial clock.
-Who makes it
-
-## Palette is the app. Mission Canvas is the company.
-Mission Canvas builds a business its own application, shaped to the way it works, and hands it over to keep. That
-is a different thing from Palette, and it starts with a conversation.
-Get Started
-
-## Try it on the sample notes. Then on one folder of your own. Download Palette
-
----
-
-Source: https://missioncanvas.ai/partners
-
-Join as a partner
-
-# Something new to offer
-the businesses you already serve.
-We build a private AI tool around the one job that costs your customer the most time, like invoices, delivery tickets or scheduling. It runs on their own computers. You bring the customer. We scope it, build it and stand behind it for 18 months.
-You earn 3% of the project for an introduction, 30% when you sell and install it, and up to 50% when you build with us.
-Book a 15-minute call See what you’d earn
-No fee to join. Your first project, we do together. Start with the work your customer already needs to do.
-
-## Already the person they call?
-Start with a business you already work for. They trust you, and that counts for more than a pitch from a stranger. These are the trades the program is for.
-- Bookkeepers and small accounting practices Invoices read, checked and filed.
-- One-person IT shops, break/fix and small MSPs Records your clients still retype by hand.
-- Web designers and small agencies Enquiries and bookings that end up copied into another system.
-- Shopify, WordPress and automation freelancers Orders, invoices and supplier paperwork matched and filed.
-- Security camera and alarm installers Delivery tickets checked against the job record.
-- AV, cabling and business phone contractors Check-in, scheduling and queues at the front desk.
-- Point-of-sale dealers Supplier invoices and delivery tickets matched to stock.
-Not on the list? If your customers run on documents, records and rules, it fits.
-After the handover
-
-## Your name is on the introduction. Ours is on the fixes.
-- 18 months of fixes, at no charge. We fix what we built for 18 months at no charge. If something we built stops working, fixing it is our job.
-- Support agreed before the work starts. Who checks the result and who supports the customer afterward is agreed and written down first, so nobody finds out at a bad moment.
-Your first project
-
-## Four steps, and we’re there for each one.
-
-### Tell us about one customer
-A short conversation about the business and the job that eats their week. Pick the one that hurts most, not the fifth on their list. No customer names or documents yet.
-
-### Run the audit with us
-Your first audit is done with us. Watch, or lead it with us beside you. The audit sets the scope and the price.
-
-### We build it, you hand it over
-Our lab builds the software. Your first install is under our review. Audit to handover takes four to six weeks.
-
-### Get paid as the customer pays
-The customer pays 25% at signing and 75% on delivery and acceptance. Your share is paid as each payment clears. See applications we have built →
-How you earn
-
-## What a project pays you.
-Your share depends on how much of the work you take on. For every $10,000 of canvas price:
-- $300 Introduce the customer 3% of the price
-- $800 Run the audit with us 8% of the price
-- $3,000 Sell it and install it 30% of the price
-- $5,000 Build the custom part with the lab 50% of the price
-Prices are quoted after each audit. This shows the arithmetic, not a typical price.
-No fee to join. No payment for recruiting. No subscription for your customer. All five partner levels, how you qualify, and how shares split
-Five rings recognize the work you take responsibility for. Each share applies to the total canvas price, with responsibilities recorded in the written agreement.
-Partner rings · cumulative shares
-Ring What you do Share of the canvas price How you qualify
-Ring 1 Referral Partner Introduce a customer who reaches an audit. 3% No prior delivery required. No fee to join.
-Ring 2 Solutions Advisor Run or co-run the audit and write the scope. 8% One audit done with us.
-Ring 3 Solutions Partner Sell, audit, install a standard canvas with the CLI and hand it over. 30% One install under our review.
-Ring 4 Forward Deployed Partner Do everything above and build the custom part in tandem with the lab. 50%
-Includes the fix reserve described below. Two custom builds accepted by the lab.
-Ring 5 Implementation Lead Recruit, train and QA-sign a team of partners while continuing to sell at your own ring. Your own ring on your own deals, plus 5%
-The 5% applies only to the team’s recorded sales that you trained the seller for and signed off. One level only. Ten installs of your own.
-The shares are cumulative: one person taking a deal from introduction through installation receives 30%, not 41%; if different people do the stages, the 30% splits into 3%, 5% and 22%.
-One job, one fixed price, quoted after the audit. 25% at signing, 75% on delivery and acceptance. Never per seat, no subscription. Partners are paid their share as each payment clears, subject to the fix reserve below. We fix what we built for 18 months at no charge.
-For a Forward Deployed Partner’s custom build, 5% of the canvas price is held within the 50% share as a fix reserve. It is released at month 18, less any fixes paid from it, under the written agreement.
-What we provide
-
-## What’s ready today.
-- Us, on your first projects
-Your first audit is done with us and your first install is under our review.
-- The audit and the lab
-We scope the work, price it and build the software.
-- Examples to show
-Applications we have built, to show a customer what is possible. See the examples
-- Palette™, to try yourself
-Our free desktop app. Local AI on your own files, so you know what you are describing. About Palette
-When your customer asks
-
-## Five questions you’ll hear, and the answers.
-What does it cost?
-One job, one fixed price, quoted after the audit. 25% at signing, 75% on delivery and acceptance. Never per seat, no subscription.
-Where does our data go?
-The software runs on your own computers. What runs locally, what may leave, and how it is logged.
-What if it breaks?
-Mission Canvas fixes what it built for 18 months at no charge.
-How long does it take?
-Four to six weeks from the audit to handover.
-Who do we call afterward?
-Whoever the handover names. That is agreed and written down before the work starts.
-Stick to these. Ask us before promising a capability, result or delivery date.
-What we ask
-
-## Start with one real customer workflow.
-Start by bringing one workflow within your first sixty days in the program. Agree access with the customer before sharing their information.
-- Listen before you offer. Ask what takes their week and what they already pay to get done. Start with the job, not the technology.
-- Show, then ask. Show an application we have built and ask whether it would help. Let the customer name the job.
-- Describe the work honestly. Report what happened, what passed and what still needs attention.
-- Use the claims we have cleared. Show what the software does. Ask before promising a capability, result or delivery date.
-- Make the handover usable. Agree who checks the result and who supports the customer afterward.
-Get in touch
-
-## Tell us about one customer.
-Book a call, or write three lines. Either is fine.
-Book a 15-minute call
-Keep customer names, confidential documents, credentials and personal records out of the booking page and out of your first message.
-You can also write directly to missioncanvasai@gmail.com.
-Three lines are enough: who you are, your trade, and one job a customer of yours would gladly hand over. Your name Your trade Choose one Bookkeepers and small accounting practices One-person IT shops, break/fix and small MSPs Web designers and small agencies Shopify, WordPress and automation freelancers Security camera and alarm installers AV, cabling and business phone contractors Point-of-sale dealers Another trade serving small businesses One job a customer of yours would gladly hand over Prepare partner email
-This opens a draft in your email app, so we can reply to you there. Review it and send it yourself. This form sends nothing. How we handle your data.
-Your email is prepared, not sent. Send it yourself after reviewing it.
-If no email draft opened, copy the text below and send it to missioncanvasai@gmail.com. Prepared email
-A few questions
-
-## Before you get in touch.
-What happens if something breaks after I hand it over?
-We fix what we built for 18 months at no charge. Who checks the result and who supports the customer afterward is agreed in writing before the work starts. If you built the custom part with the lab as a Forward Deployed Partner, fixes to it are paid from the fix reserve held within your share. Do I need to be a software developer?
-No. You need to understand the customer’s work and learn the installation and handover process. Can I start by making an introduction?
-Yes. Tell us about the kind of customer you serve and one recurring workflow. An introduction that reaches an audit earns 3% of the canvas price. What comes after the first project?
-One job at a time. When the first one works, ask the customer which job should come next, and who else they know with the same problem. Each new project is scoped and priced by its own audit. When do I get paid?
-As the customer pays. The customer pays 25% at signing and 75% on delivery and acceptance, and your share is paid as each payment clears. For a Forward Deployed Partner’s custom build, 5% of the canvas price is held as a fix reserve and released at month 18, less any fixes paid from it. Is there a subscription or a joining fee?
-No. The customer pays one fixed price for the job, with 18 months of fixes on what we built, at no charge. There is no fee to join and no payment for recruiting. Are the shares added together?
-No. The rings are cumulative. The share for your contribution includes the lower stages; it is not added on top of them. The written agreement records who does each stage and how the share is split. What does Solutions Partner mean?
-It is the delivery role for someone who sells, audits, installs a standard canvas and hands it over. Qualification requires one install under our review. Is Palette what I would sell?
-Palette is our free local app. Mission Canvas is the services company. The partner offer is a scoped audit and a canvas adapted to a business workflow, with installation and handover. Does the form send my information or book a call?
-The form prepares an email draft on your device. You review it and send it yourself; the website submits nothing. The “Book a 15-minute call” button opens a separate booking page run by Zoho Bookings. What you enter there goes to Zoho and to us.
-Partners are independent contractors, not employees. The relationship is non-exclusive. Participation, responsibilities and compensation are set out in a written agreement. No fee to join. No payment for recruiting.
-
----
-
-Source: https://missioncanvas.ai/press
-
-Press and media
-
-# Writing about Mission Canvas?
-Here are the facts, the logo and the person to talk to.
-Contact the team
-
-## About Mission Canvas
-Mission Canvas builds software around how small and mid-sized businesses already work, and runs it on their own
-computers. Each business starts with an audit. Its first canvas is for construction and real estate, covering
-daily reports, documents and job costs. One job, one fixed price, quoted after the audit. Never
-per seat, no subscription.
-Website
-missioncanvas.ai
-
-## Logo
-Use the logo on a light background, with clear space around it. Download the logo (PNG)
-
-## Press releases
-Our first release is on its way. Ask the team for the latest news in the meantime.
-
----
-
-Source: https://missioncanvas.ai/pricing
-
-Pricing
-
-# One job, one fixed price.
-Quoted after the audit. 25% at signing, 75% on delivery and acceptance. Never per seat, no subscription.
-Get Started
-- 1
-
-## The audit
-Scope agreed first
-We map how the work runs and where the hours go. You get a process map and a quote for the build.
-- 2
-
-## One fixed price
-Quoted after the audit
-Add people without adding fees. Never per seat.
-- 3
-
-## Services, quoted
-Quoted before you commit
-Fitting the application to you, new modules and support, quoted as work, not as another subscription.
-- No per-seat fees
-- No per-token charges from Mission Canvas
-- No subscription for the application we hand over
-- No new cloud account or data migration
-
-## You have two expensive options for AI. Here's a third.
-
-### Build it yourself
+# Mission Canvas: full text
+
+## Mission Canvas: Private AI for Your Business
+URL: https://missioncanvas.ai/
+
+Private AI for Your Business.
+You know your business.
+We put that knowledge to work.
+AI tools built around the way you work, running on your own computers. Save time, spend less on software that doesn't fit, and keep your information where it belongs.
+Book a call 
+→
+See how it works
+A conversation about your business. No technical knowledge needed.
+Private by design
+Your information stays under your control.
+Works with what you have
+Built to run on the computers you already own.
+Designed around people
+Practical AI for everyday work.
+WHAT GETS IN THE WAY
+You know where your business could go. The day-to-day gets in the way.
+Hours lost to paperwork. Money spent on software that doesn't fit. Customers waiting on answers buried in your files.
+Every business has opportunities hiding in plain sight.
+Here are the places owners tell us about most.
+Repetitive work taking too much time?
+We find the routine tasks AI can take off your team's plate, on your own computers.
+Important information hard to find?
+Turn what your business already knows into something simple to search.
+Spending more on tools than you need?
+Simpler software, built around your business, on computers you already own.
+Ever wished for a tool built just for you?
+Tell us how you work. We build it around you.
+Not sure where to start? That's what the call is for. 
+→
+HOW WE WORK
+Discover. Imagine. Build. Grow.
+1
+Discover
+We listen, and learn how your business really runs.
+2
+Imagine
+Together we pick the work that matters most.
+3
+Build
+We build AI tools that work the way you do, on your computers.
+4
+Grow
+You own what we build, and it grows with your business.
+How it works, step by step
+WHO WE BUILD FOR
+Built for businesses where privacy matters.
+Small and medium businesses whose work runs on documents, records and conversations, and whose clients trust them with all three.
+Healthcare
+More time for care. From the front desk to emergency-room triage, with patient information kept where it belongs.
+Construction and real estate
+Less paperwork, more building. Change orders, invoices and site records tied to the job.
+Offices: accounting, law and property
+Invoices read, checked and filed. Client files answered from the record, without uploading them.
+Shops and local services
+More room for customers. Calls answered, orders tracked, the back office handled.
+See every industry 
+→
+WHAT YOU GET
+Build smarter. Reclaim time. Spend wisely.
+Build what you need.
+Tools shaped around how your business actually works, not someone else's software.
+Get your time back.
+Less repetitive work, and more room for your team to focus on customers.
+Own what you pay for.
+One fixed price for the job, never per seat. What we build runs on your computers and stays yours.
+Technology should fit your business, not the other way around.
+How pricing works 
+→
+YOUR INFORMATION STAYS WITH YOU
+Your business. Your knowledge. Your AI.
+Your files stay on your computers. We build AI that works where your business already works, and you decide what, if anything, ever leaves. 
+How we handle your data →
+Every Mission Needs a Canvas.
+Want to try it yourself first?
+Palette is our free app. Download it, point it at a folder, and see private AI work on your own files.
+See Palette 
+→
+PRIVATE AI. HUMAN POSSIBILITIES.
+Ready to see what's possible for your business?
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+
+## How it works | Mission Canvas
+URL: https://missioncanvas.ai/how-it-works
+
+HOW IT WORKS
+From the way you work to AI you own.
+Four steps, all built around your business and run on your own computers. Here is what happens at each one, and what we ask of you.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+DISCOVER. IMAGINE. BUILD. GROW.
+Four steps. One conversation to start.
+1 · DISCOVER
+We listen first.
+On a call, and then with your team, we learn how the work really moves: the tools, the files, the handoffs, and the job that eats your week.
+Your part:
+ You tell us how your business runs. Nothing technical.
+What you get:
+ A clear picture of where the time goes.
+2 · IMAGINE
+We pick the work that matters most.
+Together we choose what to build first, and list the building blocks it needs: answering calls, reading invoices, searching your files, whatever the job calls for.
+Your part:
+ You decide what comes first.
+What you get:
+ A plan, the building blocks, and one fixed price before you commit.
+3 · BUILD
+We build it around you.
+We put the building blocks together, shape them to your rules and words, and build the parts only your business needs. It runs on computers you already own.
+Your part:
+ Your team tries it on real work and tells us what to change.
+What you get:
+ Your tools, set up and running.
+4 · GROW
+It keeps working for you.
+We hand it over. You own it. When your business changes, we add building blocks or adjust the ones you have.
+Your part:
+ You use it, and tell us what's next.
+What you get:
+ Time back, and tools that are yours to keep.
+WHAT HAPPENS TO YOUR FILES
+From scattered files to one picture of your business.
+Under the hood, in plain words. All of it happens on your own computers.
+Read
+Your files, exports and records, read where they are. Nothing to move, nothing to retype.
+Sort
+It works out what each file is about: the customers, orders, documents and people behind them.
+Connect
+It links them into one picture of how your business works, so the AI sees the connections.
+Work
+Your tools put that knowledge to work. If an outside model is ever used, only what the task needs is sent.
+HOW LONG, HOW MUCH
+Simple builds are quick. Custom builds take longer.
+A front desk that answers calls and books appointments can be running in a few weeks. A build shaped around your whole business model takes longer. Either way, you know the plan and the price before you commit.
+How pricing works 
+→
+YOUR INFORMATION STAYS WITH YOU
+Your business. Your knowledge. Your AI.
+Your files stay on your computers. We build AI that works where your business already works, and you decide what, if anything, ever leaves. 
+How we handle your data →
+Every Mission Needs a Canvas.
+PRIVATE AI. HUMAN POSSIBILITIES.
+The first step is a conversation.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+
+## Pricing: one job, one fixed price | Mission Canvas
+URL: https://missioncanvas.ai/pricing
+
+PRICING
+One job, one fixed price.
+You pay for what we build, never per seat and never by the hour. 25% when you sign. 75% when it's delivered and you accept it.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+THREE WAYS TO GET AI
+You have two expensive options for AI. Here's a third.
+Build it yourself
 Hire AI engineers and a governance team. Then spend months turning experiments into something your people can use.
-
-### Rent it
+Rent it
 More subscriptions, per seat and per use. Your sensitive work still follows someone else's rules about where it goes.
-
-### Own it
-We build it around how you work, run it on your hardware, and hand it over. A scope and a price, agreed up front.
-Your hardware. Your application. Your call on when an outside AI model is used. If you choose one, its provider
-bills you directly. Actual savings depend on the tools, staff time and outside AI services you choose to
-replace.
-
-## Questions about cost.
+Own it
+We build it around how you work, run it on your computers, and hand it over. One fixed price, agreed up front.
+WHAT SETS THE PRICE
+The price follows what we build.
+Every Mission Canvas build is made of building blocks, such as answering calls, booking appointments, creating and reading invoices, reading and filing documents, searching your files, reminders and follow-ups and reports. A simple build uses a few blocks we've already made. A build shaped around how your business makes money uses more of them, and some we make just for you. The more blocks your build needs, the higher the price.
+LEVEL 1
+A few ready-made blocks
+The quickest and lowest-priced build. We set up blocks we've already made, in your words and on your computers.
+Example: a front desk that answers calls, books appointments and sends reminders.
+LEVEL 2
+More blocks, connected
+Several blocks working together and connected to the tools and exports you already use.
+Example: invoices read, checked against orders, filed, and summed up in a weekly report.
+LEVEL 3
+Blocks built for you
+Shaped around your business model, with new blocks made for work no one else does quite like you.
+Example: a clinic's patient flow, scheduling and handovers, built around its own rules.
+B-01
+Answering calls
+B-02
+Booking appointments
+B-03
+Reminders and follow-ups
+B-04
+Call summaries
+B-05
+Handover to a person
+FIG. 01
+BUILD — FRONT DESK
+BLOCKS 005
+B-01
+Creating and reading invoices
+B-02
+Reading and filing documents
+B-03
+Searching your files
+B-04
+Filling forms
+B-05
+Reminders and follow-ups
+B-06
+Reports
+B-07
+Handover to a person
+FIG. 02
+BUILD — OFFICE
+BLOCKS 007
+B-01
+Patient flow
+B-02
+Booking appointments
+B-03
+Answering calls
+B-04
+Reading intake forms
+B-05
+Reading and filing documents
+B-06
+Searching your files
+B-07
+Handover to a person
+B-08
+Reminders and follow-ups
+B-09
+Reports
+MADE FOR YOU
++ Triage rules
+MADE FOR YOU
++ Your own handovers
+FIG. 03
+BUILD — CLINIC
+BLOCKS 011 · 2 MADE FOR YOU
+A building block we've already made
+A building block made for you
+You see the list of blocks, and the price, before you commit.
+HOW PAYING WORKS
+Four steps, no surprises.
+1
+A free call
+Tell us about your business and the work that eats your week.
+2
+A fixed quote
+We list the building blocks your build needs and give you one price.
+3
+25% at signing
+Work starts when you sign.
+4
+75% on acceptance
+You pay the rest when it's delivered and you accept it.
+ALWAYS AND NEVER
+What you won't pay for.
+No per-seat fees. Add people without adding cost.
+No per-token charges from Mission Canvas.
+No subscription for the software we hand over.
+No new cloud account or data migration.
+18 months of fixes to what we built, at no charge.
+If you choose an outside AI model for a task, its provider bills you directly. Savings depend on the tools, staff time and outside services you replace.
+Questions about cost.
 What does it cost?
-One job, one fixed price, quoted after the audit. 25% at signing, 75% on delivery and acceptance. Never per seat, no subscription. Who owns what you build?
-You do. The application is handed over to run on your hardware. What if we stop working together?
-The application keeps running on your machines.
+One fixed price for the job, set by the building blocks it needs. 25% when you sign, 75% when it's delivered and you accept it. Never per seat, no subscription.
+Why don't you charge by the hour or the week?
+Because you're buying what we build, not our time. The price is fixed before you commit, so you never pay more because something took us longer.
+Who owns what you build?
+You do. It's handed over to run on your own computers.
+What if we stop working together?
+What we built keeps running on your machines.
+What if something breaks?
+We fix what we built for 18 months at no charge.
+Is the first call free?
+Yes. It's a conversation about your business, with no obligation.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Get a price for your business.
+Start with a call. We'll tell you which building blocks you'd need.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-## Get a price for your business.
-The audit comes first. Building the tool is a separate job, quoted before you commit. Get Started
+## Book a call | Mission Canvas
+URL: https://missioncanvas.ai/audit/
 
----
+BOOK A CALL
+Let's talk about your business.
+Bring the job that keeps coming back.
+A free call with the people who would build it. You talk about how your business runs; we listen, and tell you what we'd build.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+ON THE CALL
+What happens on the call.
+1
+You tell us
+How your business runs, and the work that takes too long.
+2
+We ask
+Where the information lives, and who checks the result.
+3
+We sketch
+What we'd build, and which building blocks it needs.
+4
+You decide
+No obligation. If it's a fit, we send a fixed quote.
+WHAT TO BRING
+Nothing technical.
+If you like, have one form, report or spreadsheet in mind that eats your week. That's all.
+Pick a time that suits you. A video link comes with the booking.
+Keep customer names, confidential documents and passwords out of the booking form. You can say more on the call.
+Supporting other businesses as an IT provider or adviser? Start with one customer's workflow.
+Book a call 
+→
+YOUR INFORMATION STAYS WITH YOU
+Your business. Your knowledge. Your AI.
+Your files stay on your computers, before the call and after it. We'll show you exactly what would run where. 
+How we handle your data →
+Every Mission Needs a Canvas.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Pick a time that works for you.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-Source: https://missioncanvas.ai/privacy
+## Private AI by industry | Mission Canvas
+URL: https://missioncanvas.ai/canvases/
 
-Last updated November 12, 2026
+INDUSTRIES
+Find your kind of business.
+Every build starts from building blocks we've already made for your industry, then we shape it around you. Healthcare builds are the most tailored of all.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+INDUSTRIES
+Different businesses. A shared commitment to privacy.
+Healthcare
+More time for care. From the front desk to emergency-room triage, in clinics, practices and hospitals.
+Construction and real estate
+Less paperwork, more building. Job costs, change orders and site records.
+Office and administration
+Invoices read, checked and filed. Queries answered from the record.
+Shops and local services
+Calls answered, orders tracked, the back office handled.
+Voice and front desk
+Every call answered. Every booking on the calendar.
+Logistics
+Know which order is late before the customer calls.
+Education
+A living picture of every student, on the school's own machines.
+Events and venues
+One system from the ticket sale to the gate.
+Your field
+If your work runs on documents, records and conversations, we can build for it. Tell us about it on a call.
+YOUR INFORMATION STAYS WITH YOU
+Your business. Your knowledge. Your AI.
+Your files stay on your computers. We build AI that works where your business already works, and you decide what, if anything, ever leaves. 
+How we handle your data →
+Every Mission Needs a Canvas.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Don't see yours? Let's talk.
+If your work runs on documents, records and rules, we can build for it.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-# Your data, in plain words.
-How the website handles an audit request, and how we scope data handling for a business workflow.
+## Private AI for healthcare: clinics, practices and hospital emergency rooms | Mission Canvas
+URL: https://missioncanvas.ai/canvases/healthcare
 
-## What this website collects
-- Nothing stored on the site. The audit forms open an email in your own mail program. We only
-receive what you choose to send.
-- No cookies and no tracking. This site sets no cookies and runs no analytics today. If we add
-visitor counts, they will be cookie-free, hosted by us, and listed on this page first.
-- Arranging a time. Calls are booked on a page run by Zoho Bookings, and the video call itself runs on Zoho Meeting. “Get Started” and the partner page link to it. What you enter on the booking page, and the time you choose, goes to Zoho Bookings and to us. Please keep customer names and confidential details out of the booking form; you can say more on the call.
+HEALTHCARE
+More time for care.
+Private AI for clinics, practices and hospitals.
+From the front desk to the emergency room: the work around care, built for the way you work, with patient information kept on your own computers.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+WHERE THE TIME GOES
+Care is the job. The paperwork keeps getting in the way.
+Patients waiting to be checked in. Schedules rebuilt by hand. Intake forms, referrals and records spread across systems that don't talk to each other, and information too sensitive to send to someone else's cloud. In the emergency room, every minute spent writing things down is a minute not spent with a patient.
+FROM THE FRONT DESK TO THE EMERGENCY ROOM
+The work around care.
+We build around your practice or hospital, your rules and your systems. The software handles the work around care. Clinical decisions always stay with your clinicians.
+Patient flow
+Who is here, who is next, and where each patient is.
+Scheduling
+Appointments, changes and cancellations in one book, with reminders that go out on time.
+Intake and records
+Forms read, checked and filed to the right patient, and found again when you need them.
+Front desk and calls
+Calls answered, bookings made, and a person always one transfer away.
+IN HOSPITALS
+Triage support for the emergency room.
+When patients arrive faster than staff can write things down, triage support is built to gather what is known about each patient, keep the queue in order, and put it in front of the clinician who decides. The decision is always the clinician's.
+Built around the hospital's own triage protocol and its own words.
+Designed to run on the hospital's own computers, so patient information stays inside its walls.
+Designed so every suggestion shows where it came from, and a clinician can check it.
+A person can always take over.
+BUILDING NOW IN ITALY
+Our partners in Italy are building emergency-room triage with Mission Canvas for a public hospital system in Sardinia.
+MADE TO ORDER
+Healthcare builds are the most tailored we do.
+No two practices run the same way, and no two hospitals do. We start from the building blocks we've already made, then build the rest around how your practice or department actually works: its roles, its handovers and its rules about who may see what. From a two-room clinic to a hospital emergency department.
+We start with one workflow, such as check-in, intake or triage, and grow from there.
+Access rules are agreed in writing before anything is built: who may see what, and where it runs.
+Sensitive work runs on your own computers, on local models if you choose, and every answer records the path it took.
+You own what we build, and it keeps running if we part ways.
+BUILT BLOCK BY BLOCK
+What a build for you could include.
+Every build is made from building blocks. These are the ones businesses like yours start with. We agree yours on a call, and the price follows the blocks.
+Triage support
+Patient flow
+Booking appointments
+Answering calls
+Reading intake forms
+Reading and filing documents
+Searching your files
+Handover to a person
+Reports
+How pricing works 
+→
+YOUR INFORMATION STAYS WITH YOU
+Your files stay on your computers.
+Files are read and organized on a computer you already own. No data migration. No new cloud account. If you choose an outside AI model for a task, only what that task needs is sent, and it is logged. You can run local models instead, and send nothing out. 
+How we handle your data →
+Every Mission Needs a Canvas.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Tell us how your practice or hospital runs.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-## Why we collect it
-Only to set up and run your audit or partner call, and to follow up about it. We don't sell it, rent it or use it for
-advertising.
+## Private AI for construction and real estate: job costs, change orders, invoices | Mission Canvas
+URL: https://missioncanvas.ai/canvases/construction
 
-## Your email stays with your email provider
-Mission Canvas does not bring your company's email into an inbox of ours. If an agreed application includes email automation, the provider, access scope and any outside processing are specified for that deployment. This does not describe a feature of the current public Palette app.
+CONSTRUCTION AND REAL ESTATE
+Less paperwork. More building.
+Private AI for construction and real estate.
+Keep approved changes, invoices and site records tied to the job. Built around the computers your crew already uses.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+WHERE THE TIME GOES
+Did that change order make it into your job costs?
+A foreman has the approved change in an email. The office has a job-cost export. Someone has to match them before the next cost review, and the same thing happens with invoices, delivery tickets and fleet logs.
+WHAT WE BUILD AROUND
+Run the job, not the paperwork.
+Change orders
+Approved changes checked against job costs, with anything unmatched flagged for the office.
+Invoices and delivery tickets
+Matched to the job and the site record, so the reference back to the job is never lost.
+Fleet and equipment
+Service dates and logs in one place, with a person confirming each one.
+Estimates
+Start an estimate from reusable assemblies: materials, units and costs together.
+DESIGN AND DRAFTING
+For architects and designers too.
+Project documents, proposals and the knowledge behind every drawing, connected and searchable on your own computers.
+SEE IT ON SCREEN
+An estimate built from assemblies.
+A partner-developed staging screen from the construction walkthrough. Branding and account details removed; the data is illustrative.
+BUILT BLOCK BY BLOCK
+What a build for you could include.
+Every build is made from building blocks. These are the ones businesses like yours start with. We agree yours on a call, and the price follows the blocks.
+Creating and reading invoices
+Matching delivery tickets
+Change-order checks
+Estimates
+Fleet schedules
+Searching your files
+Reports
+How pricing works 
+→
+YOUR INFORMATION STAYS WITH YOU
+Your files stay on your computers.
+Files are read and organized on a computer you already own. No data migration. No new cloud account. If you choose an outside AI model for a task, only what that task needs is sent, and it is logged. You can run local models instead, and send nothing out. 
+How we handle your data →
+Every Mission Needs a Canvas.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Bring one job you want to fix.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-## How our software handles your business files
-- Your files are read and organized on your own computer.
-- An outside model or service receives the information required by the agreed integration. Review that scope before enabling it.
-- Using a local model does not by itself rule out other network connections; review the complete workflow.
+## Private AI for offices: invoice processing, client files, recurring work | Mission Canvas
+URL: https://missioncanvas.ai/canvases/office
 
----
+OFFICE AND ADMINISTRATION
+Invoices read, checked and filed.
+Private AI for accounting, law and property offices.
+The repetitive back-office work, done on your own computers, with client files that never leave them.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+WHERE THE TIME GOES
+The same paperwork, every week.
+Invoices typed in by hand. Questions about a payment answered by digging through folders. Monthly jobs that follow the same steps every time, and client files you'd never upload to someone else's AI.
+WHAT WE BUILD AROUND
+Invoices read, checked and filed.
+Invoices
+Read from what arrives, checked against the record, and filed in the right place.
+Queries
+Questions about an invoice, a payment or a client file answered from the record, with the source.
+Recurring work
+The weekly and monthly jobs that follow the same steps every time, done the same way every time.
+For accounting practices, law offices and property managers. 
+Can AI check client files without uploads? 
+→
+BUILT BLOCK BY BLOCK
+What a build for you could include.
+Every build is made from building blocks. These are the ones businesses like yours start with. We agree yours on a call, and the price follows the blocks.
+Creating and reading invoices
+Reading and filing documents
+Searching your files
+Reminders and follow-ups
+Reports
+Filling forms
+How pricing works 
+→
+YOUR INFORMATION STAYS WITH YOU
+Your files stay on your computers.
+Files are read and organized on a computer you already own. No data migration. No new cloud account. If you choose an outside AI model for a task, only what that task needs is sent, and it is logged. You can run local models instead, and send nothing out. 
+How we handle your data →
+Every Mission Needs a Canvas.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Show us the job that eats your week.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-Source: https://missioncanvas.ai/private-ai-for-confidential-files
+## Private AI for shops and local businesses | Mission Canvas
+URL: https://missioncanvas.ai/canvases/local-business
 
-Private AI for small firms
+SHOPS AND LOCAL SERVICES
+More room for your customers.
+Private AI for shops and local services.
+Calls answered, orders tracked and the back office handled, built around how your shop already works.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+WHERE THE TIME GOES
+You opened a business to serve customers, not to do admin.
+Calls you can't pick up while you're with a customer. Orders and stock tracked on paper or in three apps. Supplier invoices piling up for the weekend.
+WHAT WE BUILD AROUND
+More room for your customers.
+Calls and bookings
+Every call answered, every booking on the calendar, and a person one transfer away.
+Orders and stock
+What's selling, what's running low, and what's late, in one place.
+Supplier paperwork
+Invoices and delivery notes matched and filed without the weekend.
+Bakeries, florists, shops, salons, workshops and studios: if your work runs on calls, orders and paperwork, it fits.
+BUILT BLOCK BY BLOCK
+What a build for you could include.
+Every build is made from building blocks. These are the ones businesses like yours start with. We agree yours on a call, and the price follows the blocks.
+Answering calls
+Booking appointments
+Order tracking
+Creating and reading invoices
+Reminders and follow-ups
+Reports
+How pricing works 
+→
+YOUR INFORMATION STAYS WITH YOU
+Your files stay on your computers.
+Files are read and organized on a computer you already own. No data migration. No new cloud account. If you choose an outside AI model for a task, only what that task needs is sent, and it is logged. You can run local models instead, and send nothing out. 
+How we handle your data →
+Every Mission Needs a Canvas.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Tell us about your business.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-# Can AI check client files without uploads?
-A month-end figure looks off. Trace it to the ledger rows on your firm’s own computers.
-Mission Canvas builds tools that read the files you choose on your own computers. Test a check with sample files first.
-See how it works Book a 15-minute workflow call
-Illustrative workflow
+## AI receptionist for small businesses: phone, WhatsApp, email | Mission Canvas
+URL: https://missioncanvas.ai/canvases/voice-front-desk
 
-## Follow one number back to the ledger.
+VOICE AND FRONT DESK
+Every call answered.
+An AI front desk for your business.
+It answers the phone, WhatsApp and email, books and reschedules, and hands over to a person when it should.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+WHAT IT HANDLES TODAY
+Every call answered. Every booking on the calendar.
+An agent answers the phone, WhatsApp and email, books and reschedules, and hands over to a person. These parts work now.
+The appointment book
+Books, reschedules and cancels on your real calendar, and confirms what it did.
+Calls a person should take
+A person is always one transfer away, with the conversation so far.
+The call record
+A summary, the audio and a transcript kept for every conversation.
+SEE IT ON SCREEN
+Calls and handovers, together.
+An edited demonstration of the Italian interface. Identifying details removed; figures are illustrative, not customer results.
+BUILT BLOCK BY BLOCK
+What a build for you could include.
+Every build is made from building blocks. These are the ones businesses like yours start with. We agree yours on a call, and the price follows the blocks.
+Answering calls
+WhatsApp and email
+Booking appointments
+Reminders and follow-ups
+Handover to a person
+Call summaries
+How pricing works 
+→
+YOUR INFORMATION STAYS WITH YOU
+Your files stay on your computers.
+Files are read and organized on a computer you already own. No data migration. No new cloud account. If you choose an outside AI model for a task, only what that task needs is sent, and it is logged. You can run local models instead, and send nothing out. 
+How we handle your data →
+Every Mission Needs a Canvas.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Hear what it would say for your business.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-### Today
-A total looks wrong. A reviewer opens several exports to find the entries behind it.
+## Order tracking software for small logistics companies | Mission Canvas
+URL: https://missioncanvas.ai/canvases/logistics
 
-### What you could build
-A workflow built for that check points to the rows behind the difference so the reviewer can decide what needs a second look.
+LOGISTICS
+Know which order is late before the customer calls.
+Private AI for logistics.
+Orders, stages and customer updates in one place, checked overnight on your own computers.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+WHAT IT HANDLES TODAY
+Orders, stages and customer updates in one place.
+Checked overnight on your own computers. These parts work now.
+The order file
+One record per order, from quote to closed. Your spreadsheet is the import.
+The morning list
+Worked out overnight: what stalled, what's at risk, and where the bottleneck is.
+Customer updates
+Drafted from the record. A person approves each one before it goes.
+SEE IT ON SCREEN
+Today, at a glance.
+A demonstration based on a supplied logistics dashboard, branding edited, with sample orders.
+BUILT BLOCK BY BLOCK
+What a build for you could include.
+Every build is made from building blocks. These are the ones businesses like yours start with. We agree yours on a call, and the price follows the blocks.
+Order tracking
+Overnight risk check
+Customer updates
+Reading and filing documents
+Reports
+How pricing works 
+→
+YOUR INFORMATION STAYS WITH YOU
+Your files stay on your computers.
+Files are read and organized on a computer you already own. No data migration. No new cloud account. If you choose an outside AI model for a task, only what that task needs is sent, and it is logged. You can run local models instead, and send nothing out. 
+How we handle your data →
+Every Mission Needs a Canvas.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Show us where orders get stuck.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-## See how an answer links to its source.
-In Palette, select a claim to see the sentence and file it came from. The screenshot uses sample notes. Watch the Palette walkthrough
+## Private AI for schools: student profiles and parent summaries | Mission Canvas
+URL: https://missioncanvas.ai/canvases/education
 
-## Which job would you start with?
-Choose a job to see what you can test with sample files.
-Compare two ledger exports
-Start with two fictional CSV exports. Choose one discrepancy you can reproduce and decide what the reviewer needs to see beside it. Trace a figure to its source
-Pick a figure you already know. Ask the tool to point to the original row and check whether a colleague can verify it independently. Work within a no-upload policy
-Pick a sample folder and a local model. Confirm which files the tool can read and check whether the job needs any outside connection.
+EDUCATION
+A living picture of every student.
+Private AI for schools.
+Built from what teachers already notice, on the school's own machines. Student data never leaves the school.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+WHAT IT HANDLES TODAY
+A living picture of every student.
+Say or type what you noticed in under a minute, and the right student's profile updates. These parts work now.
+Student and class profiles
+A learning profile for each student and class that keeps growing across grades and teachers.
+Progress notes
+A note that covers several students is split, so each student gets only their part.
+Summaries for parents
+Drafted only from confirmed entries. Nothing goes home until every sentence traces back to one.
+Exercises from your coursework
+Activities adapted from the school's own books, in three levels.
+SEE IT ON A REAL DAY
+A recording of the shipped build.
+Recorded 21 September 2026 on version 0.2.106, unedited. The class is a sample.
+BUILT BLOCK BY BLOCK
+What a build for you could include.
+Every build is made from building blocks. These are the ones businesses like yours start with. We agree yours on a call, and the price follows the blocks.
+Observations
+Progress notes
+Parent summaries
+Exercises
+Searching your files
+How pricing works 
+→
+YOUR INFORMATION STAYS WITH YOU
+Your files stay on your computers.
+Files are read and organized on a computer you already own. No data migration. No new cloud account. If you choose an outside AI model for a task, only what that task needs is sent, and it is logged. You can run local models instead, and send nothing out. 
+How we handle your data →
+Every Mission Needs a Canvas.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Tell us how your school works.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-## A check you can try
-Put a made-up job cost in a short text file. Ask where that cost came from and follow the answer back to the file. Would a colleague be able to check the figure without asking you?
-A local workflow suits a team that needs to check an answer against its own records. If the job begins with scanned forms, the free app skips those files.
+## Ticketing and access control software for venues | Mission Canvas
+URL: https://missioncanvas.ai/canvases/events-venues
 
-## What stays on your computer, and what can leave?
-For a client file, begin with a folder containing one fictional record. Palette lists the files without opening them. You give permission before it reads the files you choose. Follow a line in its generated document to the source sentence. See the folder walkthrough.
-An outside service receives only what the agreed task needs, with permission.
-See what your team can check and how the files are used.
+EVENTS AND VENUES
+One system from the ticket sale to the gate.
+Software for events and venues.
+Ticketing, check-in, the box office and your visitor list, for events and permanent venues.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+WHAT IT HANDLES TODAY
+Ticketing, check-in and the box office in one system.
+For events and permanent venues. These parts work now; it already runs to 15 modules and 80 features.
+Tickets
+Issued once, by type, and checked at every gate.
+The gate
+A clear yes or no at every scan, with the reason.
+The box office
+Online and walk-up sales in one catalog, and a cash drawer that adds up.
+BUILT BLOCK BY BLOCK
+What a build for you could include.
+Every build is made from building blocks. These are the ones businesses like yours start with. We agree yours on a call, and the price follows the blocks.
+Ticketing
+Check-in
+Box office
+Visitor list
+Reports
+How pricing works 
+→
+YOUR INFORMATION STAYS WITH YOU
+Your files stay on your computers.
+Files are read and organized on a computer you already own. No data migration. No new cloud account. If you choose an outside AI model for a task, only what that task needs is sent, and it is logged. You can run local models instead, and send nothing out. 
+How we handle your data →
+Every Mission Needs a Canvas.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Tell us about your venue.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-## Set it up yourself or have it built around your job?
-If you like setting up tools yourself, try Palette, the free desktop app for Mac, Windows and Linux. It reads.txt,.md,.csv,.json and.ics files. It skips PDFs and Office files.
-For a fitted tool, Mission Canvas starts with an audit, a review of one job and the files and people it depends on. We design around that job, build the application for your machines and hand it over. You own what we build.
+## Your data stays yours: private, on-premise AI | Mission Canvas
+URL: https://missioncanvas.ai/security
 
-## Questions from small firms
-
-### Can a law firm use AI on client documents without risking privilege?
-Local processing lets a firm choose where a document is read. Privilege and confidentiality require a separate legal assessment. ABA Formal Opinion 512 discusses professional duties when lawyers use generative AI.
-Read the American Bar Association’s guidance.
-
-### What can a small accounting firm use on client files without uploading them?
-Try a sample ledger exported as CSV. Check a figure in the answer against its source row before using it in your work.
-
-### Can AI read our job-cost spreadsheets locally?
-Export a sample sheet to CSV and keep the original for comparison. Palette skips the Office workbook itself.
-
-### Can an insurance broker use AI on client financial documents?
-Start with a fictional client record in a supported format. Agree which fields a reviewer needs to see and what can be shared before trying real financial records.
-
-### How can a construction consultant review change orders without exposing contract pricing?
-Choose a sample change order in plain text and keep the job on a local model. Check each quoted price against the source before a person approves any sharing.
-
-## Which check takes longest at month-end?
-Bring one recurring task. We’ll talk through the files it uses, where it can run and who checks the result. Book a 15-minute workflow call
-
----
-
-Source: https://missioncanvas.ai/security
-
-Your data
-
-# Your files stay on your computers.
-What is read locally, what may leave and what your team needs to check. The audit defines the boundary for the proposed workflow.
-
-## Make the boundary clear.
-We build applications to run on your own computers. The exact files, connections and review steps depend on the workflow and deployment. Agree them before work begins.
-
-### What can it read?
-Identify the files, accounts and records needed for the agreed workflow. Keep the scope visible to the people using it.
-
-### What may leave?
-Identify any outside model or service, what it receives and who authorizes that connection.
-
-### What can you check?
-Agree which source records, activity history and review steps the team needs to inspect the result.
-Local processing and external sharing are different decisions. For the current public Palette app, see its supported formats and limits before using your own files. See what Palette does today →
-
-## Questions about data.
+YOUR DATA
+Your files stay on your computers.
+What we read, what may leave, and what you can check, agreed with you before anything is built.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+THREE QUESTIONS, ANSWERED UP FRONT
+Make the boundary clear.
+We build software to run on your own computers. Before any build, we agree three things with you, in writing.
+What can it read?
+The files, accounts and records the job needs, and nothing else. The list stays visible to the people using it.
+What may leave?
+Any outside model or service, what it would receive, and who approves that connection. Often the answer is nothing.
+What can you check?
+The source records, activity history and review steps your team needs to check a result.
+HOW IT RUNS
+Built to stay yours.
+Files are read and organized on a computer you already own. No data migration. No new cloud account.
+If you choose an outside AI model for a task, only what that task needs is sent, and it is logged.
+You can run local models instead, and send nothing out.
+What we build is yours. If we part ways, it keeps running on your machines.
+Questions about data.
 Does our data leave our computers?
-Local processing and outside connections are scoped separately. We agree which files the application may read, what an external service would receive and what your team needs to review. See the public Palette page for the limits of the current downloadable app. Do we need new hardware?
-We assess your existing workstation or server against the workflow. Any additional hardware, model or service requirement is agreed in the scope. Can we keep the tools we use today?
-Yes. We build around the tools, files and exports you already use. The audit establishes which connections exist and which would need to be built.
-For how this website and the audit handle your details, read the privacy page.
+Your files are read and organized on your own computers. If a task ever needs an outside service, we agree with you, before the build, exactly what it would receive.
+Do we need new hardware?
+Usually not. We check your existing workstation or server against the job. Anything extra is agreed in the quote.
+Can we keep the tools we use today?
+Yes. We build around the tools, files and exports you already use.
+For how this website and the booking page handle your details, read the 
+privacy page
+. For the limits of the free Palette app today, see 
+Palette
+.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Ask us anything about your data.
+On a call, we'll show you exactly what would run where for your business.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-## Do what you do best. We'll handle the software.
-The audit comes first. Building the tool is a separate job, quoted before you commit. Get Started
+## About | Mission Canvas
+URL: https://missioncanvas.ai/about
 
----
+ABOUT MISSION CANVAS
+AI should back up your expertise, not replace it.
+We help businesses put what they already know to work, with AI they own and can answer for.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+THE TEAM
+The people you'll talk to.
+Jason Covington
+Fractional CFO, CPO and COO practice.
+Mical Neill
+Twelve years in voice and knowledge systems.
+Daniele Mulas
+IT, and making things useful to real people.
+Pierfrancesco Borghero
+Running development teams.
+WHAT WE BELIEVE
+Technology should earn trust, not demand it.
+Own your workflows.
+What your business knows sits in email, documents, drives and people's heads. We connect it on hardware you control.
+You decide what runs where.
+Your work runs on your machines. You decide what leaves, which AI models are used, and why.
+Work should be visible.
+Spreadsheets changed finance. Computer-aided design changed engineering. We want you to see how your work flows, and improve it.
+WHAT WE'RE WORKING TOWARD
+Give people their time back.
+These are outcomes we're working toward, not results we claim today.
+Cut repetitive work, so attention goes to people, ideas and decisions.
+Make AI understandable: systems you can see into, explain and check.
+Keep what people know, before it leaves with someone who retires.
+Let anyone shape a workflow, not only developers.
+Privacy, security and human oversight first.
+YOUR INFORMATION STAYS WITH YOU
+Your business. Your knowledge. Your AI.
+Your files stay on your computers. We build AI that works where your business already works, and you decide what, if anything, ever leaves. 
+How we handle your data →
+Every Mission Needs a Canvas.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Your business already knows how to work. Your software should too.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-Source: https://missioncanvas.ai/what-is-mission-canvas
+## Partners: offer private AI to the businesses you serve | Mission Canvas
+URL: https://missioncanvas.ai/partners
 
-What is Mission Canvas
+PARTNERS
+Something new to offer the businesses you already serve.
+We build private AI around the job that costs your customer the most time. It runs on their own computers. You bring the customer; we scope it, build it and stand behind it for 18 months.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+WHO IT'S FOR
+Already the person they call?
+Start with a business you already work for. They trust you, and that counts for more than a pitch from a stranger.
+Bookkeepers and accounting practices
+IT shops and small MSPs
+Web designers and agencies
+Automation freelancers
+Security and alarm installers
+AV, cabling and phone contractors
+Point-of-sale dealers
+HOW YOU EARN
+Your share follows the work you take on.
+Shares apply to the project's fixed price, paid as each customer payment clears. No fee to join, no payment for recruiting, no subscription for your customer.
+What you do
+Your share
+How you qualify
+Introduce a customer who reaches a quote
+3%
+Nothing required
+Run or co-run the first conversation and write the scope
+8%
+One done with us
+Sell it, install it and hand it over
+30%
+One install under our review
+Build the custom part with our lab
+up to 50%
+Two custom builds accepted by the lab
+Shares are cumulative, not added together: one partner taking a project from introduction to install receives 30%. Full terms, including the fix reserve on custom builds, are in the written agreement.
+YOUR FIRST PROJECT
+We do the first one together.
+1
+Tell us about one customer
+The business and the job that eats their week. No names or documents yet.
+2
+Scope it with us
+We list the building blocks and set the fixed price together.
+3
+We build, you hand over
+Our lab builds it. Your first install is under our review.
+4
+Get paid as they pay
+25% at signing and 75% on acceptance. Your share follows each payment.
+AFTER THE HANDOVER
+Your name is on the introduction. Ours is on the fixes.
+18 months of fixes, at no charge.
+If something we built stops working, fixing it is our job.
+Support agreed up front.
+Who checks the result and who supports the customer is written down before the work starts.
+Palette, to show what's possible.
+Our free app runs local AI on your own files, so you can show a customer, not just describe it.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Let's talk about one of your customers.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-# Software built around how your business works.
-Mission Canvas audits how your work moves, builds the application from a working starting point for your
-industry, runs it on your own computers, and hands it over.
+## Questions about private AI for your business | Mission Canvas
+URL: https://missioncanvas.ai/faq
 
-## Three parts.
-- 01
+QUESTIONS
+Asked before every call.
+If yours isn't here, ask it on the call.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+The questions owners ask.
+What is Mission Canvas?
+Private AI for small and medium businesses. We learn how your business works, build AI tools around it from building blocks, and hand them over to run on your own computers.
+Who is it for?
+Small and medium businesses whose work runs on documents, records and conversations: healthcare practices, construction and real estate, accounting, law and property offices, shops and local services, front desks, logistics, schools and venues.
+Do I need to know anything about AI?
+No. You need to know your business. We help you find where AI fits.
+What happens on the first call?
+You tell us how your business runs and what takes too long. We tell you what we'd build and which building blocks it needs. It's free, with no obligation.
+How long does a build take?
+A simple build, like a front desk that answers calls and books appointments, can be running in a few weeks. A build shaped around your whole business takes longer. You know the plan before you commit.
+What does it cost?
+One fixed price for the job, set by the building blocks it needs. 25% at signing, 75% on delivery and acceptance. Never per seat, no subscription. 
+How pricing works
+.
+Who owns what you build?
+You do. It's handed over to run on your own computers, and it keeps running if we part ways.
+Does our data leave our computers?
+Your files are read and organized on your own computers. If a task ever needs an outside service, we agree with you beforehand exactly what it would receive.
+Do we need new hardware?
+Usually not. We check your existing computers against the job. Anything extra is agreed in the quote.
+Can we keep the tools we use today?
+Yes. We build around the tools, files and exports you already use.
+Can my bookkeeper or IT firm bring you in?
+Yes. We work with the advisers a business already trusts. 
+How partnering works
+.
+What is Palette?
+Our free desktop app for Mac, Windows and Linux. It runs local AI on your own files, one folder at a time, and every line it writes links back to its source.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Still have a question? Ask a person.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-### An audit
-We sit with your team and map how the work really moves, and measure where the time goes.
-- 02
+## Palette: a free local AI app for your documents | Mission Canvas
+URL: https://missioncanvas.ai/palette
 
-### A canvas
-A working application for your industry: its workflows, words and rules, already built. We change it to fit you.
-- 03
+FREE APP
+Palette. Try private AI on your own files.
+It asks first. Then it shows its work.
+A free app for your computer. Give it one folder. It reads only what you allow, and every line it writes leads back to the sentence it came from.
+Book a call 
+→
+Download Palette
+A conversation about your business. No technical knowledge needed.
+DOWNLOAD
+Free. No account. No card.
+Version 0.4.6, released 23 November 2026. The Mac app is signed and notarized; the Windows installer is code-signed.
+Mac 
+↓
+Windows 
+↓
+Linux 
+↓
+On Windows in this release you can create, shape, download and print documents. File and voice-note attachments, local mail and calendar, and saving to a chosen folder are not yet available there. Palette runs on a computer; on a phone, send yourself this page.
+SEE IT WORK
+Ask, change, read it back.
+One take on the sample notes: a spoken request finds nineteen facts and the document appears; a change becomes a new version; then it reads the document aloud with a voice that runs on the machine.
+105 seconds, unedited. Recorded 21 September 2026.
+THE RULES IT KEEPS
+Easier to describe by what it won't do without you.
+It never goes looking.
+It works on the folders you hand it, one at a time.
+It reads nothing until you say so.
+Listing a folder opens no file. Every file it read is listed afterwards.
+Nothing in the document is made up.
+The document is the facts you accepted. If it isn't in your notes, it isn't in the document.
+Nothing it keeps is hidden.
+What you asked for is listed on screen, and every version of the document is kept.
+It doesn't need a model to work.
+The sample runs with no AI model installed and no key, and the app says so.
+It lists what it connects to.
+On a fresh install, after the whole sample, that list reads "none yet".
+THE FIRST FIVE MINUTES
+What you'll see, in order.
+It opens empty, with one button.
+ No account and nothing to set up. Try it with four invented sample notes first.
+It shows you a folder before it reads it.
+ Names and counts only. It says what it would read and skip, and waits.
+Every line leads back to its sentence.
+ Each claim sits beside the words it came from, and the file they're in.
+WHAT IT'S FOR
+Good for documents where a wrong sentence is expensive.
+Reviews, briefs and summary sheets assembled from scattered notes; finding where a number came from. It isn't for web search, your inbox, errands or free writing. Today it reads plain text files (.txt, .md, .csv, .json, .ics); PDFs and Office files are listed and skipped, and it tells you so.
+PALETTE IS THE APP. MISSION CANVAS IS THE COMPANY.
+Want it built around your business?
+Palette shows what private AI can do on your files. We build the version made for your business.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-### A handover
-It runs on your own computers, under your control. Four to six weeks from audit to handover.
+## Download the apps | Mission Canvas
+URL: https://missioncanvas.ai/apps/
 
-## What it is not.
+DOWNLOAD
+Download the apps.
+Desktop apps for Mac, Windows and Linux. They run on your own computer.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+PALETTE
+Palette: free. Try it on your own files.
+Mac 
+↓
+Windows 
+↓
+Linux 
+↓
+Mac: open the .dmg and drag the app into Applications. Windows: run the -Setup.exe installer. Linux: open the .deb with your software installer, or run 
+sudo apt install ~/Downloads/MissionCanvas.deb
+. 
+About Palette
+EDUCATION
+The education workspace.
+Mac ↓
+Windows ↓
+Linux ↓
+Linux AppImages need 
+chmod +x
+ before they run. On Ubuntu 22.04 or newer, first run 
+sudo apt install libfuse2
+.
+FOR DEVELOPERS
+Install the command line.
+A terminal build for asking questions against a repository or a folder. It ships on its own release train.
+macOS and Linux
+curl -fsSL https://missioncanvas.ai/install-cli.sh | sh
+Windows
+irm https://missioncanvas.ai/install-cli.ps1 | iex
+Developer docs
+PRIVATE AI. HUMAN POSSIBILITIES.
+Want it built around your business?
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-### Not a chatbot
-The AI works inside an application built around your workflow, with your rules and records.
+## What is Mission Canvas? Private AI for your business
+URL: https://missioncanvas.ai/what-is-mission-canvas
 
-### Not rented by the seat
-One job, one fixed price, quoted after the audit. No per-seat or per-token fees.
+WHAT IS MISSION CANVAS
+Private AI for your business, built around how it works.
+Mission Canvas learns how your business works, builds AI tools around it from building blocks, and hands them over to run on your own computers.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+THREE PARTS
+A conversation, a build, a handover.
+A conversation
+We listen to how your business runs and find the work that matters most.
+A build
+We put together the building blocks the job needs, and make the parts only you need.
+A handover
+It runs on your own computers, under your control. You own it.
+WHAT IT IS NOT
+Not a chatbot. Not rented by the seat.
+Not a chatbot
+The AI works inside tools built around your workflow, with your rules and records.
+Not rented by the seat
+One fixed price for the job, set by what we build. No per-seat or per-token fees.
+Not a report in a drawer
+It ends in software your team uses, not a slide deck.
+WHO IT IS FOR
+Small and medium businesses where privacy matters.
+Healthcare practices, construction and real estate, accounting, law and property offices, shops and local services, front desks, logistics, schools and venues.
+Find your kind of business 
+→
+PRIVATE AI. HUMAN POSSIBILITIES.
+Ready to see what's possible for your business?
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-### Not a report that sits in a drawer
-The audit ends in software your team uses, not a slide deck.
+## Why Mission Canvas: private AI you own
+URL: https://missioncanvas.ai/why-mission-canvas
 
-## Who it is for.
-Small and mid-sized businesses whose work runs on documents, records and rules.
-‹
-- CV-05 In progress Construction & Real Estate Job site, office and fleet in one system.
-- CV-01 Education A living picture of every student, built from what teachers notice.
-- CV-02 Logistics Every order, its stage, and who is waiting on it, checked overnight.
-- CV-03 Voice & Front Desk Agents that answer, book and follow up on the channels people use.
-- CV-04 Events & Venues From online checkout to the gate, on one commercial engine.
-- CV-06 In progress Healthcare Live flows and queues, with sensitive data kept where it belongs.
-- CV-07 In progress Office & Administration The repetitive back-office work, extracted, checked and filed.
-- CV-08 Everything else If the work runs on documents, records and rules, we can build for it. ›
-
-## Read next.
-
-### How it works
-The four steps, and what happens to your files.
-
-### Pricing
-How Mission Canvas charges.
-
-### Questions
-What owners ask before an audit.
-
-## Do what you do best. We'll handle the software.
-The audit comes first. Building the tool is a separate job, quoted before you commit. Get Started
-
----
-
-Source: https://missioncanvas.ai/why-mission-canvas
-
-Why Mission Canvas
-
-# Your business already knows what it needs to know.
-It's just scattered across drives, inboxes, spreadsheets, systems and people. We put it in order, on your own
-computers, and build the software that works with it.
-
-## Scattered files
+WHY MISSION CANVAS
+Your business already knows what it needs to know.
+It's scattered across drives, inboxes, spreadsheets, systems and people. We put it in order, on your own computers, and build the tools that work with it.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+THE PROBLEM
+Knowledge everywhere, answers nowhere.
+Scattered files
 Years of documents, exports and scans that nobody can search as one.
-
-## Systems that don’t talk
+Systems that don't talk
 Accounting, job software, spreadsheets and email each hold a piece. None holds the whole.
+Copying by hand
+People carry information between tools by hand. That's where time and accuracy go.
+BEFORE YOU CHOOSE
+What to ask any AI provider.
+Question
+Ask first
+Mission Canvas
+Where your data lives
+Where is each part of the work processed?
+On your own computers
+How you pay
+What is included, and what is billed separately?
+One fixed price for the job, set by what we build. Never per seat
+What you get
+Which job will your team be able to do?
+Tools built around your workflow, then handed over
+Who owns it
+What happens if we stop paying?
+You own it. It keeps running on your machines
+YOUR INFORMATION STAYS WITH YOU
+Your business. Your knowledge. Your AI.
+Your files stay on your computers. We build AI that works where your business already works, and you decide what, if anything, ever leaves. 
+How we handle your data →
+Every Mission Needs a Canvas.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Ready to see what's possible for your business?
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-## Copying by hand
-People carry information between tools by hand. That is where time and accuracy go.
+## Can AI check client files without uploads? | Mission Canvas
+URL: https://missioncanvas.ai/private-ai-for-confidential-files
 
-## What to establish before choosing a solution.
-Question Ask first Mission Canvas
-Where your data lives Where is each part of the workflow processed? On your own computers
-How you pay What is included, and what is billed separately? One job, one fixed price, quoted after the audit. No per-seat fees
-What you get Which job will the team be able to complete? Software built around your workflow, then handed over
-Who it is for Who uses the result and who supports it? Small and mid-sized businesses, starting with construction
+CLIENT FILES, NO UPLOADS
+Can AI check client files without uploads?
+Yes, on your own computers.
+For accounting, law and property offices: AI that reads client files where they already are, and shows you the source of every answer.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+AN EVERYDAY CHECK
+Follow one number back to the ledger.
+A total looks wrong, and a reviewer opens several exports to find the entries behind it. A tool built for that check points to the rows behind the difference, so the reviewer decides what needs a second look.
+In Palette, every claim sits beside the sentence and file it came from. Sample notes.
+WHAT STAYS, WHAT CAN LEAVE
+Your files stay on your computers.
+The tool lists the files without opening them, and reads only what you allow.
+An outside service, if one is ever used, receives only what the agreed task needs, with your permission.
+You own what we build, and it runs on your machines.
+Questions.
+Can a law firm use AI on client documents without risking privilege?
+Local processing lets a firm choose where a document is read. Privilege and confidentiality need a separate legal assessment; ABA Formal Opinion 512 discusses lawyers' duties when using generative AI.
+What can a small accounting firm use on client files without uploading them?
+Start with a sample ledger exported as CSV, and check a figure in the answer against its source row before relying on it.
+Can AI read our job-cost spreadsheets locally?
+Yes, on your own computer. Start with a sample sheet exported to CSV and keep the original to compare.
+How can a construction consultant review change orders without exposing contract pricing?
+Keep the job on a local model and check each quoted price against its source before anyone approves sharing.
+Want to try it yourself first?
+Palette is our free app. Download it, point it at a folder, and see private AI work on your own files.
+See Palette 
+→
+PRIVATE AI. HUMAN POSSIBILITIES.
+Which check takes longest at month-end?
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-## How Mission Canvas makes money.
-One job, one fixed price, quoted after the audit. Never per seat. The whole model, with what each
-part covers, is on the pricing page.
+## What can you offer clients who ask for private AI? | Mission Canvas
+URL: https://missioncanvas.ai/for-it-providers/clients-asking-about-ai
 
-## Built to stay yours.
+FOR IT PROVIDERS
+What can you offer clients who ask for private AI?
+One job, scoped, on their own machines.
+For IT providers and MSPs: take a client's request to a scope they can review, and earn a share of the build.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+AN EVERYDAY REQUEST
+Take one client request to a scope they can review.
+An accounting client asks for AI at month-end. You propose a first job: compare two sample ledger exports, point to the difference, and have the client's reviewer check the source rows.
+Accounting
+Compare ledger exports and agree who checks the result.
+Legal
+Find a clause in a sample file and agree what stays on the workstation.
+Construction
+Review a change order against the job-cost export.
+WORKING WITH US
+Your client, our build, your share.
+3% for an introduction, 30% when you sell and install, up to 50% when you build with us.
+How partnering works 
+→
+Questions.
+What should an AI readiness assessment include?
+Map one job from its first file to its last approval: the machine, the person reviewing the result, and any connection that would take data outside the client's control.
+How can a security-focused provider offer AI that keeps client work on their machines?
+Start with supported local files and a local model, and agree the allowed connections with the client before designing the workflow.
+What can we offer a small-business client asking about AI?
+Offer to walk through a single job together. A scoped review gives the client a written account of the work before they decide on a build.
+Want to try it yourself first?
+Palette is our free app. Download it, point it at a folder, and see private AI work on your own files.
+See Palette 
+→
+PRIVATE AI. HUMAN POSSIBILITIES.
+What are your clients asking AI to do?
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-### Runs on hardware you own
-A workstation or a server you already have. No data migration, no new cloud account.
+## I built an AI automation for my business and it keeps breaking. Who can help? | Mission Canvas
+URL: https://missioncanvas.ai/finish-a-stuck-ai-automation
 
-### Agree the model and connections
-Choose the supported local model and any outside service as part of the scoped deployment. Review what each connection receives.
+FINISH A STUCK AUTOMATION
+Your AI automation keeps breaking?
+We can help you finish it.
+Bring the job it was meant to do. We'll build it properly around that job, on your own computers, and hand it over.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+A CHECK YOU CAN TRY
+Find the first step that goes wrong.
+Take an input that used to work and one that fails. Walk through both, mark the first different result, and look at the source a reviewer would use to decide which answer is right. That step is where the build starts.
+WHO IT SUITS
+A repeatable job, and a handover to your team.
+This suits a business that wants a tool fitted to a repeatable job, owned by its own team. Repairing someone else's hosted service needs a support agreement with that service.
+Questions.
+My small business tried to build an AI assistant and got stuck. What are my options?
+If you enjoy maintaining it, isolate one failing step and try it with sample files. For a fitted build, bring the same example to a call.
+How can a freelancer support an AI tool without being on call all the time?
+Write down who owns the tool after handover and who reviews a failed result. Agree ongoing support when scoping the work.
+Who owns the tool when it is finished?
+You do. We hand over what we build, and it runs on your machines.
+Want to try it yourself first?
+Palette is our free app. Download it, point it at a folder, and see private AI work on your own files.
+See Palette 
+→
+PRIVATE AI. HUMAN POSSIBILITIES.
+Show us where it breaks.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-### Yours to keep
-We hand the software over. If we part ways, it keeps running on your machines. Read how we handle your data
+## Press and media | Mission Canvas
+URL: https://missioncanvas.ai/press
 
-## For partners with a customer workflow in mind.
-Start with one job your customers keep asking you to solve. We agree a scoped engagement, the output and how it will be checked on their systems. A broader application comes after that first useful result.
-How partnering works → See work you can inspect →
+PRESS
+Writing about Mission Canvas?
+Here are the facts, the logo, and the people to talk to.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+ABOUT MISSION CANVAS
+In one paragraph.
+Mission Canvas builds private AI for small and medium businesses. It learns how a business works, builds AI tools around it from building blocks, and hands them over to run on the business's own computers. One job, one fixed price, never per seat. Based in San Francisco.
+Download the logo (PNG)
+Use the logo on a light background, with clear space around it. Our first press release is on its way.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Talk to the team.
+For interviews and background, book a call and say it's for press.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
 
-## Do what you do best. We'll handle the software.
-The audit comes first. Building the tool is a separate job, quoted before you commit. Get Started
+## Privacy and data handling | Mission Canvas
+URL: https://missioncanvas.ai/privacy
+
+PRIVACY
+Your data, in plain words.
+Last updated 30 November 2026.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+THIS WEBSITE
+What this website collects.
+Nothing stored on the site.
+ There are no forms on this website.
+No cookies and no tracking.
+ This site sets no cookies and runs no analytics today. If we ever add visitor counts, they'll be cookie-free, hosted by us, and listed here first.
+Booking a call.
+ Calls are booked on a page run by Zoho Bookings, and the video call runs on Zoho Meeting. What you enter there, and the time you choose, goes to Zoho Bookings and to us. Please keep customer names and confidential details out of the booking form; you can say more on the call.
+Why we collect it.
+ Only to arrange and hold your call, and to follow up about it. We don't sell it, rent it or use it for advertising.
+THE SOFTWARE WE BUILD
+How our software handles your business files.
+Your files are read and organized on your own computer.
+An outside model or service receives only what the agreed integration requires. Review that scope before enabling it.
+Using a local model doesn't by itself rule out other network connections; we review the complete workflow with you.
+We don't bring your company's email into an inbox of ours. If a build includes email, the provider, access and any outside processing are specified for that build.
+PRIVATE AI. HUMAN POSSIBILITIES.
+Questions about privacy? Ask us.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+
+## Developer docs | Mission Canvas
+URL: https://missioncanvas.ai/docs
+
+DOCS
+Developer docs.
+The command line is a developer tool under construction. Written documentation isn't published yet.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
+START HERE
+Three commands.
+mc setup
+Configure models.
+mc run "query"
+Ask something.
+mc health
+System status.
+Install the command line 
+→
+PRIVATE AI. HUMAN POSSIBILITIES.
+Building something for a business? Let's talk.
+Book a call 
+→
+A conversation about your business. No technical knowledge needed.
