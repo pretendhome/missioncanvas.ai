@@ -29,8 +29,8 @@
 
 ## Optional
 
-- [Palette: a free local AI app for your documents](https://missioncanvas.ai/palette): Palette is a free desktop app for Mac, Windows and Linux. Give it one folder: it reads only what you allow, on your computer, and every line leads back to its source.
-- [Download the apps](https://missioncanvas.ai/apps/): Desktop apps for Mac, Windows and Linux that run on your own computer: Palette, the education workspace, and the command line.
+- [The free Mission Canvas app: private AI on your own files](https://missioncanvas.ai/palette): The free Mission Canvas app for Mac, Windows and Linux. Give it one folder: it reads only what you allow, on your computer, and every line leads back to its source.
+- [Download the apps](https://missioncanvas.ai/apps/): Desktop apps for Mac, Windows and Linux that run on your own computer: the free app, the education workspace, and the command line.
 - [Can AI check client files without uploads?](https://missioncanvas.ai/private-ai-for-confidential-files): Private AI that checks client files on your own computers: follow a number back to the ledger, trace a figure to its source, work within a no-upload policy.
 - [What can you offer clients who ask for private AI?](https://missioncanvas.ai/for-it-providers/clients-asking-about-ai): For IT providers and MSPs: turn a client's AI request into one scoped job, built on their own machines, with a partner share for you.
 - [I built an AI automation for my business and it keeps breaking. Who can help?](https://missioncanvas.ai/finish-a-stuck-ai-automation): Got an AI automation that keeps breaking? We help small businesses finish it as a tool built around the job, handed over to run on your own computers.

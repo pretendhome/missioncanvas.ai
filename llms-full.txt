@@ -77,8 +77,8 @@ Your files stay on your computers. We build AI that works where your business al
 How we handle your data →
 Every Mission Needs a Canvas.
 Want to try it yourself first?
-Palette is our free app. Download it, point it at a folder, and see private AI work on your own files.
-See Palette 
+Our free app runs on your own computer. Download it, point it at a folder, and see private AI work on your own files.
+Try the free app 
 →
 PRIVATE AI. HUMAN POSSIBILITIES.
 Ready to see what's possible for your business?
@@ -780,8 +780,8 @@ Can we keep the tools we use today?
 Yes. We build around the tools, files and exports you already use.
 For how this website and the booking page handle your details, read the 
 privacy page
-. For the limits of the free Palette app today, see 
-Palette
+. For the limits of the free app today, see 
+the free app
 .
 PRIVATE AI. HUMAN POSSIBILITIES.
 Ask us anything about your data.
@@ -794,11 +794,17 @@ A conversation about your business. No technical knowledge needed.
 URL: https://missioncanvas.ai/about
 
 ABOUT MISSION CANVAS
-AI should back up your expertise, not replace it.
-We help businesses put what they already know to work, with AI they own and can answer for.
+Designing the future of human and AI collaboration.
+Mission Canvas exists to help every person and every organization design, understand and continuously improve the work that matters most, through AI they can actually answer for.
 Book a call 
 →
 A conversation about your business. No technical knowledge needed.
+OUR MISSION
+AI should not replace human expertise. It should amplify it.
+We are building toward a world where intelligent systems help people spend less time searching, organizing and repeating work, and more time creating, solving problems, caring for others and making decisions that matter.
+OUR VISION
+Every important workflow should be visible, improvable and trusted.
+Spreadsheets transformed finance. Computer-aided design transformed engineering. Mission Canvas aims to do the same for knowledge work: a system where people can see how work flows, understand how decisions were made, and improve the way they work over time.
 THE TEAM
 The people you'll talk to.
 Jason Covington
@@ -894,7 +900,7 @@ Your name is on the introduction. Ours is on the fixes.
 If something we built stops working, fixing it is our job.
 Support agreed up front.
 Who checks the result and who supports the customer is written down before the work starts.
-Palette, to show what's possible.
+The free app, to show what's possible.
 Our free app runs local AI on your own files, so you can show a customer, not just describe it.
 PRIVATE AI. HUMAN POSSIBILITIES.
 Let's talk about one of your customers.
@@ -938,24 +944,26 @@ Can my bookkeeper or IT firm bring you in?
 Yes. We work with the advisers a business already trusts. 
 How partnering works
 .
-What is Palette?
-Our free desktop app for Mac, Windows and Linux. It runs local AI on your own files, one folder at a time, and every line it writes links back to its source.
+Is there something I can try myself?
+Yes: our free app for Mac, Windows and Linux. It runs private AI on your own files, one folder at a time, and every line it writes links back to its source. 
+Try the free app
+.
 PRIVATE AI. HUMAN POSSIBILITIES.
 Still have a question? Ask a person.
 Book a call 
 →
 A conversation about your business. No technical knowledge needed.
 
-## Palette: a free local AI app for your documents | Mission Canvas
+## The free Mission Canvas app: private AI on your own files
 URL: https://missioncanvas.ai/palette
 
 FREE APP
-Palette. Try private AI on your own files.
+Try private AI on your own files.
 It asks first. Then it shows its work.
-A free app for your computer. Give it one folder. It reads only what you allow, and every line it writes leads back to the sentence it came from.
+Our free app for your computer. Give it one folder. It reads only what you allow, and every line it writes leads back to the sentence it came from.
 Book a call 
 →
-Download Palette
+Download the free app
 A conversation about your business. No technical knowledge needed.
 DOWNLOAD
 Free. No account. No card.
@@ -966,7 +974,7 @@ Windows
 ↓
 Linux 
 ↓
-On Windows in this release you can create, shape, download and print documents. File and voice-note attachments, local mail and calendar, and saving to a chosen folder are not yet available there. Palette runs on a computer; on a phone, send yourself this page.
+On Windows in this release you can create, shape, download and print documents. File and voice-note attachments, local mail and calendar, and saving to a chosen folder are not yet available there. It runs on a computer; on a phone, send yourself this page. Its working name is Palette, so you may see that name inside the app.
 SEE IT WORK
 Ask, change, read it back.
 One take on the sample notes: a spoken request finds nineteen facts and the document appears; a change becomes a new version; then it reads the document aloud with a voice that runs on the machine.
@@ -996,9 +1004,9 @@ Every line leads back to its sentence.
 WHAT IT'S FOR
 Good for documents where a wrong sentence is expensive.
 Reviews, briefs and summary sheets assembled from scattered notes; finding where a number came from. It isn't for web search, your inbox, errands or free writing. Today it reads plain text files (.txt, .md, .csv, .json, .ics); PDFs and Office files are listed and skipped, and it tells you so.
-PALETTE IS THE APP. MISSION CANVAS IS THE COMPANY.
+THE FREE APP IS THE START
 Want it built around your business?
-Palette shows what private AI can do on your files. We build the version made for your business.
+The free app shows what private AI can do on your files. We build the version made for your business.
 Book a call 
 →
 A conversation about your business. No technical knowledge needed.
@@ -1012,8 +1020,8 @@ Desktop apps for Mac, Windows and Linux. They run on your own computer.
 Book a call 
 →
 A conversation about your business. No technical knowledge needed.
-PALETTE
-Palette: free. Try it on your own files.
+THE FREE APP
+The free app: try it on your own files.
 Mac 
 ↓
 Windows 
@@ -1023,7 +1031,7 @@ Linux
 Mac: open the .dmg and drag the app into Applications. Windows: run the -Setup.exe installer. Linux: open the .deb with your software installer, or run 
 sudo apt install ~/Downloads/MissionCanvas.deb
 . 
-About Palette
+About the free app
 EDUCATION
 The education workspace.
 Mac ↓
@@ -1142,7 +1150,7 @@ A conversation about your business. No technical knowledge needed.
 AN EVERYDAY CHECK
 Follow one number back to the ledger.
 A total looks wrong, and a reviewer opens several exports to find the entries behind it. A tool built for that check points to the rows behind the difference, so the reviewer decides what needs a second look.
-In Palette, every claim sits beside the sentence and file it came from. Sample notes.
+In the free app, every claim sits beside the sentence and file it came from. Sample notes.
 WHAT STAYS, WHAT CAN LEAVE
 Your files stay on your computers.
 The tool lists the files without opening them, and reads only what you allow.
@@ -1158,8 +1166,8 @@ Yes, on your own computer. Start with a sample sheet exported to CSV and keep th
 How can a construction consultant review change orders without exposing contract pricing?
 Keep the job on a local model and check each quoted price against its source before anyone approves sharing.
 Want to try it yourself first?
-Palette is our free app. Download it, point it at a folder, and see private AI work on your own files.
-See Palette 
+Our free app runs on your own computer. Download it, point it at a folder, and see private AI work on your own files.
+Try the free app 
 →
 PRIVATE AI. HUMAN POSSIBILITIES.
 Which check takes longest at month-end?
@@ -1199,8 +1207,8 @@ Start with supported local files and a local model, and agree the allowed connec
 What can we offer a small-business client asking about AI?
 Offer to walk through a single job together. A scoped review gives the client a written account of the work before they decide on a build.
 Want to try it yourself first?
-Palette is our free app. Download it, point it at a folder, and see private AI work on your own files.
-See Palette 
+Our free app runs on your own computer. Download it, point it at a folder, and see private AI work on your own files.
+Try the free app 
 →
 PRIVATE AI. HUMAN POSSIBILITIES.
 What are your clients asking AI to do?
@@ -1232,8 +1240,8 @@ Write down who owns the tool after handover and who reviews a failed result. Agr
 Who owns the tool when it is finished?
 You do. We hand over what we build, and it runs on your machines.
 Want to try it yourself first?
-Palette is our free app. Download it, point it at a folder, and see private AI work on your own files.
-See Palette 
+Our free app runs on your own computer. Download it, point it at a folder, and see private AI work on your own files.
+Try the free app 
 →
 PRIVATE AI. HUMAN POSSIBILITIES.
 Show us where it breaks.
