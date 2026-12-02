@@ -41,7 +41,7 @@
 <section class="section" id="site" aria-labelledby="site-h">
   <div class="wrap">
     <div class="intro"><p class="eyebrow">THIS WEBSITE</p><h2 id="site-h">What this website collects.</h2></div>
-    <ul class="checks"><li><b>Nothing stored on the site.</b> There are no forms on this website.</li><li><b>No cookies and no tracking.</b> This site sets no cookies and runs no analytics today. If we ever add visitor counts, they'll be cookie-free, hosted by us, and listed here first.</li><li><b>Booking a call.</b> Calls are booked on a page run by Zoho Bookings, and the video call runs on Zoho Meeting. What you enter there, and the time you choose, goes to Zoho Bookings and to us. Please keep customer names and confidential details out of the booking form; you can say more on the call.</li><li><b>Why we collect it.</b> Only to arrange and hold your call, and to follow up about it. We don't sell it, rent it or use it for advertising.</li></ul>
+    <ul class="checks"><li><b>Nothing stored on the site.</b> There are no forms on this website.</li><li><b>No cookies and no tracking.</b> This site sets no cookies and runs no analytics today. If we ever add visitor counts, they'll be cookie-free, hosted by us, and listed here first.</li><li><b>Booking a call.</b> Calls are booked on a page run by Zoho Bookings, and the video call runs on Zoho Meeting. What you enter there, and the time you choose, goes to Zoho Bookings and to us. Please keep customer names and confidential details out of the booking form; you can say more on the call.</li><li><b>Which ad or post brought you.</b> If you arrive from one of our ads or posts, its short code stays in your own browser for this visit only (no cookie), so a call you book is counted for that ad or post. Nothing about you is sent to us until you book.</li><li><b>Why we collect it.</b> Only to arrange and hold your call, and to follow up about it. We don't sell it, rent it or use it for advertising.</li></ul>
   </div>
 </section>
 <section class="section soft" id="software" aria-labelledby="software-h">
@@ -69,5 +69,11 @@
     <p class="foot-bottom">Mission Canvas · San Francisco · Private AI. Human possibilities.</p>
   </div>
 </footer>
+<script>/* An ad or post that links here with ?Ref=<code> keeps its code on every Book a call link for this visit, so a call
+booked after reading two pages is still counted for the ad. Same rule as /book/. The search pages keep their own calendars. */
+(function(){var rx=/^[a-z]{1,4}[0-9a-z]{1,12}$/,r=null,q=new URLSearchParams(location.search).getAll('Ref');
+try{if(q.length===1&&rx.test(q[0])){r=q[0];sessionStorage.setItem('mcRef',r)}else{r=sessionStorage.getItem('mcRef')}}catch(e){if(q.length===1&&rx.test(q[0]))r=q[0]}
+if(!r||!rx.test(r))return;document.querySelectorAll('a[href^="https://missioncanvas.ai/book/?Ref="]').forEach(function(a){
+var u=new URL(a.href);if(/^(sbx)?gpt/.test(u.searchParams.get('Ref')||''))return;u.searchParams.set('Ref',r);a.href=u.toString()})})();</script>
 </body>
 </html>
