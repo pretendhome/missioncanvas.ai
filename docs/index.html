@@ -63,5 +63,11 @@
     <p class="foot-bottom">Mission Canvas · San Francisco · Private AI. Human possibilities.</p>
   </div>
 </footer>
+<script>/* An ad or post that links here with ?Ref=<code> keeps its code on every Book a call link for this visit, so a call
+booked after reading two pages is still counted for the ad. Same rule as /book/. The search pages keep their own calendars. */
+(function(){var rx=/^[a-z]{1,4}[0-9a-z]{1,12}$/,r=null,q=new URLSearchParams(location.search).getAll('Ref');
+try{if(q.length===1&&rx.test(q[0])){r=q[0];sessionStorage.setItem('mcRef',r)}else{r=sessionStorage.getItem('mcRef')}}catch(e){if(q.length===1&&rx.test(q[0]))r=q[0]}
+if(!r||!rx.test(r))return;document.querySelectorAll('a[href^="https://missioncanvas.ai/book/?Ref="]').forEach(function(a){
+var u=new URL(a.href);if(/^(sbx)?gpt/.test(u.searchParams.get('Ref')||''))return;u.searchParams.set('Ref',r);a.href=u.toString()})})();</script>
 </body>
 </html>
