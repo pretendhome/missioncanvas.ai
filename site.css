@@ -316,3 +316,7 @@ nav a[aria-current="page"]{color:var(--terracotta);text-decoration:underline;tex
 .grid6{grid-auto-rows:1fr}
 @media (max-width:900px){.stage{height:auto;min-height:320px}.grid6{grid-auto-rows:minmax(84px,auto)}}
 .comp[hidden]{display:none}
+
+/* menu with Partners: keep labels on one line; menu takes its own row below 1200px */
+nav a{white-space:nowrap}
+@media (min-width:1001px) and (max-width:1200px){nav{order:3;flex-basis:100%;gap:6px 22px;flex-wrap:wrap}.header-row{flex-wrap:wrap}}
